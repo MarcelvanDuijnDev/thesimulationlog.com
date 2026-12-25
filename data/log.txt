@@ -1,0 +1,474 @@
+# The Simulation Log. One entry per block:
+# year | date shown | kind | place | title | Wikipedia page | anniversary (MM-DD, optional)
+# log text
+# what really happened
+
+== 0 | Boot | Before life
+
+-13800000000 | 13.8 billion years ago | Added | Universe | The Big Bang | Big_Bang
+Executed universe.exe. Physics engine initialised, expansion set to infinite. No rollback available.
+The universe began expanding from an extremely hot and dense state about 13.8 billion years ago.
+
+-13799620000 | 380,000 years later | Fixed | Universe | The first light | Recombination_(cosmology)
+Removed the fog from the renderer. Light can now travel.
+After about 380,000 years the universe had cooled enough for atoms to form, and light could move freely. We still measure it as the cosmic microwave background.
+
+-13600000000 | About 13.6 billion years ago | Added | Universe | The first stars | Stellar_population
+Lighting installed. The heavier materials needed for planets, bicycles and tea are being produced inside.
+The first stars lit up a few hundred million years after the Big Bang. Stars make most elements heavier than helium.
+
+-4600000000 | 4.6 billion years ago | Added | Solar System | The Sun | Formation_and_evolution_of_the_Solar_System
+Main light source mounted. Expected battery life: ten billion years.
+The Sun formed from a collapsing cloud of gas and dust. It is now a little less than halfway through its life.
+
+-4540000000 | 4.54 billion years ago | Added | Solar System | Earth | History_of_Earth
+Planetary assets merged. Surface currently hostile to all player classes.
+Earth formed from material orbiting the young Sun and was largely molten at first.
+
+-4500000000 | 4.5 billion years ago | Incident | Earth | The Moon | Giant-impact_hypothesis
+Unplanned collision with object 'Theia'. Debris reused as a satellite. Tides enabled as a side effect.
+According to the leading theory, the Moon formed from debris after a body about the size of Mars struck the young Earth.
+
+== 1 | Life | 3.5 billion years ago to 3 million years ago
+
+-3500000000 | At least 3.5 billion years ago | Added | Earth | Life | Abiogenesis
+Self-copying process found running in the oceans. Nobody remembers starting it. Left on.
+The oldest widely accepted traces of life are about 3.5 billion years old. How it began is still an open question.
+
+-2400000000 | 2.4 billion years ago | Incident | Earth | The Great Oxidation Event | Great_Oxidation_Event
+Cyanobacteria released oxygen without a change request. Toxic to most users at the time. Users adapted or were removed.
+Oxygen made by photosynthesis built up in the air for the first time and changed the chemistry of the whole planet.
+
+-717000000 | 717 million years ago | Incident | Earth | Snowball Earth | Snowball_Earth
+Thermostat stuck at minimum. Screen frozen, in the literal sense.
+Ice sheets reached the tropics and may have covered nearly the whole planet for tens of millions of years.
+
+-539000000 | 539 million years ago | Added | Earth | The Cambrian explosion | Cambrian_explosion
+Character creator released. Eyes, shells and legs now available. Some early designs withdrawn without comment.
+Within a relatively short time, most major groups of animals appear in the fossil record.
+
+-470000000 | About 470 million years ago | Added | Earth | Plants on land | Evolutionary_history_of_plants
+Playable area expanded to include land. Default colour changed to green.
+Plants related to today's mosses and liverworts began to cover the land.
+
+-375000000 | 375 million years ago | Changed | Earth | Fish with limbs | Tiktaalik
+Fish granted limited access to land. Access was never revoked, which explains most of what follows.
+Tiktaalik is a fossil fish with fins that have the beginnings of a wrist. It belongs to the period in which animals moved onto land.
+
+-252000000 | 252 million years ago | Incident | Earth | The Great Dying | Permian–Triassic_extinction_event
+Largest data loss on record. Restored from a very small backup.
+The Permian–Triassic extinction wiped out most species in the sea and on land. Enormous volcanic eruptions in Siberia are the main suspect.
+
+-230000000 | 230 million years ago | Added | Earth | Dinosaurs | Dinosaur
+Large units introduced as a temporary solution. Kept for over 160 million years.
+The oldest known dinosaurs lived about 230 million years ago. The first ones were fairly small.
+
+-66000000 | 66 million years ago | Removed | Earth | The end of the dinosaurs | Cretaceous–Paleogene_extinction_event
+Dinosaur class discontinued after external impact. Birds remain supported as a legacy version. Mammals merged into the main branch.
+An asteroid of roughly ten kilometres hit what is now Mexico. About three quarters of all species disappeared.
+
+== 2 | Early users | 3.3 million years ago to 10,000 BC
+
+-3300000 | 3.3 million years ago | Added | Africa | Stone tools | Stone_tool
+Inventory slot unlocked. First item: rock. Second item: sharper rock.
+The oldest known stone tools were found in Lomekwi, Kenya. They are older than our own genus, Homo.
+
+-1000000 | About 1 million years ago | Added | Africa | Control of fire | Control_of_fire_by_early_humans
+Crafting menu extended with 'cooked'. Burn damage enabled by default.
+Burnt bone and plant ash in Wonderwerk Cave, South Africa, are among the earliest solid evidence that humans used fire.
+
+-300000 | 300,000 years ago | Changed | Africa | Homo sapiens | Early_modern_human
+Current player model released. Known issues: back, knees, impatience.
+The oldest fossils attributed to our species come from Jebel Irhoud, Morocco, and are about 300,000 years old.
+
+-50000 | About 50,000 years ago | Added | Asia | Cave paintings | Cave_painting
+First user-generated content. Comment section not available yet.
+Some of the oldest known paintings of animals are in caves on the Indonesian island of Sulawesi.
+
+== 3 | Settlements | 10,000 BC to 476
+
+-10000 | About 10,000 BC | Changed | Middle East | Farming | Neolithic_Revolution
+Walking no longer required to obtain food. Population cap raised. Rent, taxes and Mondays to follow.
+People in several parts of the world began to grow crops and keep animals, and settled in one place.
+
+-7500 | About 7500 BC | Added | Middle East | Cats | Domestication_of_the_cat
+Cats added to settlements. Their settings are read-only.
+Cats came to farming villages for the mice in the grain. In Cyprus, a cat was buried next to a human about 9,500 years ago.
+
+-3500 | About 3500 BC | Added | Middle East | The wheel | Wheel
+Friction issue resolved. Expected to be reinvented regularly.
+The oldest evidence of wheeled vehicles is from the second half of the fourth millennium BC.
+
+-3200 | About 3200 BC | Added | Middle East | Writing | Cuneiform
+Memory now persists between generations. First saved files: receipts for grain and beer.
+Writing developed in Mesopotamia from record-keeping. Many of the earliest clay tablets are administration.
+
+-2600 | About 2600 BC | Added | Africa | The Great Pyramid of Giza | Great_Pyramid_of_Giza
+Large object placed in Giza. No documentation delivered with it. Expect questions.
+Built as a tomb for Pharaoh Khufu. It was the tallest structure made by people for more than 3,800 years.
+
+-1750 | About 1750 BC | Added | Middle East | The Code of Hammurabi | Code_of_Hammurabi
+Rules published in a visible place. 'I did not know' is no longer accepted as a reason.
+One of the oldest and best preserved legal texts, with about 282 laws carved in stone in Babylon.
+
+-1177 | About 1200 BC | Incident | Middle East | The Bronze Age collapse | Late_Bronze_Age_collapse
+Several connected services went down within a few decades. Every log points to another log.
+Major powers around the eastern Mediterranean fell in a short time. Drought, invasions, earthquakes and broken trade routes are all suspected.
+
+-776 | 776 BC | Added | Europe | The Olympic Games | Ancient_Olympic_Games
+Competitive mode enabled once every four years. Clothing not required.
+776 BC is the traditional date of the first Olympic Games in Greece. Athletes competed naked.
+
+-508 | 508 BC | Changed | Europe | Democracy in Athens | Athenian_democracy
+Voting enabled for a minority of accounts. Women, slaves and foreigners report that the button does nothing. Fix scheduled for much later.
+Reforms by Cleisthenes laid the basis for government by citizens, which meant free adult men of Athenian descent.
+
+-300 | About 300 BC | Added | Africa | Euclid's Elements | Euclid's_Elements
+Documentation for space published in thirteen parts. Still in use without major corrections.
+Euclid's book on geometry was used as a textbook for more than two thousand years.
+
+-240 | About 240 BC | Fixed | Africa | The size of the Earth | Eratosthenes
+Map size measured with a stick, a shadow and some arithmetic. The flat version is no longer supported, though a few users still run it.
+Eratosthenes compared shadows in two Egyptian cities and calculated the circumference of the Earth remarkably well.
+
+-48 | 48 BC | Incident | Africa | The Library of Alexandria | Library_of_Alexandria
+Storage damaged by fire. No off-site copy. The lesson about backups was written on a scroll, which was also lost.
+A fire during Julius Caesar's war in Alexandria may have destroyed part of the library. It mostly declined over centuries.
+
+-44 | 15 March 44 BC | Removed | Europe | Julius Caesar | Assassination_of_Julius_Caesar | 03-15
+Account 'Julius_Caesar' requested permanent admin rights. Request declined 23 times.
+A group of senators stabbed Caesar 23 times, a month after he was made dictator for life. The Republic did not come back.
+
+79 | 79 | Incident | Europe | Vesuvius | Eruption_of_Mount_Vesuvius_in_79_AD
+Mountain listed as inactive. The listing was incorrect. Pompeii preserved in its last known state.
+The eruption buried Pompeii and Herculaneum. Excavations have shown daily life in a Roman town in rare detail.
+
+105 | About 105 | Added | Asia | Paper | History_of_paper
+Lightweight storage format released in China. Replaces bamboo, which did not fold.
+The court official Cai Lun is traditionally credited with improving paper-making. Older paper has been found as well.
+
+476 | 476 | Removed | Europe | The Western Roman Empire | Fall_of_the_Western_Roman_Empire
+Central server shut down after long-running maintenance problems. Users moved to many smaller private servers.
+Odoacer deposed the emperor Romulus Augustulus. The eastern half of the empire carried on for almost a thousand years.
+
+== 4 | Middle Ages | 476 to 1492
+
+628 | 628 | Added | Asia | Zero | Brahmagupta
+Support for nothing added. Dividing by it remains undefined.
+The Indian mathematician Brahmagupta wrote down rules for calculating with zero. His rule for dividing by zero did not survive.
+
+820 | About 820 | Added | Middle East | Algebra | Al-Jabr
+Unknown values are now allowed. The author's name was reused for 'algorithm'.
+Al-Khwarizmi wrote his book on solving equations in Baghdad. The word algebra comes from its title.
+
+1054 | 4 July 1054 | Incident | Universe | A star in broad daylight | SN_1054 | 07-04
+Extra light visible in the daytime sky for 23 days. Ticket closed by itself.
+Chinese astronomers recorded an exploding star. What is left of it is now called the Crab Nebula.
+
+1088 | 1088 | Added | Europe | The University of Bologna | University_of_Bologna
+Training environment opened. Students organised themselves and set rules for the teachers.
+Traditionally seen as the oldest university in continuous operation. Its students hired their own professors.
+
+1215 | 15 June 1215 | Changed | Europe | Magna Carta | Magna_Carta | 06-15
+Admin rights of the English king limited in writing. He accepted the terms of service and asked for a rollback within weeks.
+King John agreed to the charter under pressure from his barons. The Pope annulled it that same summer, but later versions became law.
+
+1347 | 1347 | Incident | Eurasia | The Black Death | Black_Death
+Critical incident across several regions. Cause unknown to everyone, no treatment available. Recovery took generations.
+The plague killed an estimated third to half of all people in Europe within a few years, and many more elsewhere.
+
+1440 | About 1440 | Added | Europe | The printing press | Printing_press
+Copying moved from manual to automatic. Price per copy down, number of opinions up.
+Johannes Gutenberg combined movable metal type with a press in Mainz. Movable type already existed in China and Korea.
+
+1453 | 29 May 1453 | Changed | Europe | The fall of Constantinople | Fall_of_Constantinople | 05-29
+Server moved to a new owner after more than eleven centuries. City walls are no longer considered sufficient security.
+The Ottoman army under Mehmed II took the city with the help of large cannons. It was the end of the Eastern Roman Empire.
+
+== 5 | Connected world | 1492 to 1760
+
+1492 | 12 October 1492 | Changed | Americas | Columbus reaches the Americas | Voyages_of_Christopher_Columbus | 10-12
+Two halves of the map connected. The user responsible reported arriving somewhere else.
+Columbus thought he had reached Asia. For the people who already lived there, the consequences were catastrophic.
+
+1522 | 6 September 1522 | Added | Global | The first trip around the world | Magellan_expedition | 09-06
+First full lap of the map completed. Five ships sent, one returned.
+Magellan was killed on the way. Juan Sebastián Elcano brought the ship Victoria home with 18 men on board.
+
+1543 | 1543 | Fixed | Europe | Copernicus moves the Earth | De_revolutionibus_orbium_coelestium
+Corrected a reference point: Earth is no longer the centre of everything. Several administrators appealed.
+Copernicus described a system in which the planets move around the Sun. His book came out in the year he died.
+
+1582 | 15 October 1582 | Fixed | Europe | The Gregorian calendar | Gregorian_calendar | 10-15
+Clock drift corrected. The day after 4 October was 15 October. Lost days were not refunded.
+Pope Gregory XIII skipped ten days to bring the calendar back in line with the seasons. Some countries followed centuries later.
+
+1602 | 20 March 1602 | Added | Europe | Shares for everyone | Dutch_East_India_Company | 03-20
+Ownership can now be cut into small pieces. So can responsibility.
+The Dutch East India Company raised money from the public through shares, which could be traded in Amsterdam. Its trade was built on violence as well.
+
+1610 | 7 January 1610 | Added | Europe | Galileo sees moons around Jupiter | Galilean_moons | 01-07
+Zoom function released. First finding: other planets have moons too. Reporter later placed under restrictions.
+With his own telescope, Galileo saw what turned out to be four moons. In 1633 he was put under house arrest for his views.
+
+1637 | February 1637 | Incident | Europe | Tulip mania | Tulip_mania
+Flower priced as a house. Price corrected in February. The flower was fine.
+Prices for tulip bulbs in the Dutch Republic rose to extremes and then collapsed. The damage to the economy was probably smaller than the story says.
+
+1687 | 5 July 1687 | Added | Europe | Newton's Principia | Philosophiæ_Naturalis_Principia_Mathematica | 07-05
+Gravity documented. It had been running for some time.
+Isaac Newton described the laws of motion and gravity in one book, for apples and planets alike.
+
+== 6 | Machines | 1760 to 1900
+
+1769 | 1769 | Changed | Europe | Watt's steam engine | Watt_steam_engine
+Muscle replaced by steam in selected processes. For the side effect on the atmosphere, see open issues.
+James Watt patented a steam engine that wasted far less fuel. It became one of the motors of the Industrial Revolution.
+
+1776 | 4 July 1776 | Changed | Americas | The Declaration of Independence | United_States_Declaration_of_Independence | 07-04
+Thirteen accounts left the group and wrote their own terms. Several of the listed rights were not yet enabled for everyone.
+The American colonies broke away from Great Britain. Slavery continued in the new country for almost ninety years.
+
+1789 | 14 July 1789 | Changed | Europe | The French Revolution | French_Revolution | 07-14
+Admin rights revoked from below. The metric system was included in a later release.
+The storming of the Bastille became the symbol of the revolution. The metric system was adopted in France in 1795.
+
+1796 | 14 May 1796 | Added | Europe | The first vaccine | Smallpox_vaccine | 05-14
+Immune system now accepts practice files.
+Edward Jenner protected a boy against smallpox with material from cowpox. The word vaccine comes from the Latin for cow.
+
+1816 | 1816 | Incident | Global | The year without a summer | Year_Without_a_Summer
+Summer failed to load in Europe and North America. Cause: one volcano. A group of writers stuck indoors delivered 'Frankenstein'.
+The eruption of Mount Tambora in 1815 cooled the climate. Harvests failed and food became scarce.
+
+1825 | 27 September 1825 | Added | Europe | The railway | Stockton_and_Darlington_Railway | 09-27
+Travel time reduced. Delays introduced in the same version.
+The Stockton and Darlington Railway in England was the first public railway to use steam locomotives.
+
+1833 | 28 August 1833 | Removed | Europe | Slavery in the British Empire | Slavery_Abolition_Act_1833 | 08-28
+Practice removed from most of the empire. It should never have been released. Removal elsewhere took decades longer.
+The law paid compensation, but to the slave owners and not to the people who had been enslaved.
+
+1843 | 1843 | Added | Europe | The first published program | Note_G
+Program delivered for a machine that did not exist. Still the only software project to finish before the hardware.
+Ada Lovelace published a method for Charles Babbage's Analytical Engine to calculate Bernoulli numbers. The engine was never built.
+
+1859 | 1 September 1859 | Incident | Global | The Carrington Event | Carrington_Event | 09-01
+Solar storm. Some telegraphs kept working with the batteries removed. Most equipment that could have failed had not been invented.
+The strongest solar storm on record caused auroras close to the tropics. A similar storm today could damage power grids and satellites.
+
+1859.9 | 24 November 1859 | Added | Global | On the Origin of Species | On_the_Origin_of_Species | 11-24
+Changelog of life published. The process turns out to run without supervision.
+Charles Darwin explained how species change through natural selection. The first print run was taken up by booksellers on the first day.
+
+1876 | 10 March 1876 | Added | Americas | The telephone | Telephone | 03-10
+Voice calls enabled. The first call was a request to come over in person.
+Alexander Graham Bell said to his assistant: "Mr. Watson, come here, I want to see you."
+
+1879 | 1879 | Changed | Americas | A light bulb that lasts | Incandescent_light_bulb
+Night made optional.
+Many inventors had made electric lamps. Thomas Edison's team made one that burned long enough to be useful at home.
+
+1893 | 19 September 1893 | Fixed | Oceania | Women vote in New Zealand | Women's_suffrage_in_New_Zealand | 09-19
+Voting button repaired for women in one region. Report had been open since 508 BC.
+New Zealand was the first self-governing country where women could vote in parliamentary elections.
+
+1895 | 8 November 1895 | Added | Europe | X-rays | X-ray | 11-08
+Transparency setting found by accident. First public demonstration: a hand, with ring.
+Wilhelm Röntgen saw a screen light up while testing electricity in a glass tube. He made an image of his wife's hand weeks later.
+
+== 7 | Twentieth century | 1900 to 2000
+
+1903 | 17 December 1903 | Added | Americas | The Wright brothers fly | Wright_Flyer | 12-17
+Flight enabled for 12 seconds. Legroom not yet an issue.
+Orville Wright flew 37 metres at Kitty Hawk. The fourth and longest flight of that day took 59 seconds.
+
+1905 | 1905 | Changed | Universe | Special relativity | Special_relativity
+Time is no longer a global variable.
+Albert Einstein, then working at the patent office in Bern, showed that time passes differently for observers who move differently.
+
+1912 | 15 April 1912 | Incident | Atlantic | The Titanic | Titanic | 04-15
+Ship listed as practically unsinkable. Listing removed. Rules for lifeboats and radio watch updated for all ships.
+The Titanic hit an iceberg on its first voyage. About 1,500 people died. There was room in the lifeboats for only about half of those on board.
+
+1914 | 28 July 1914 | Incident | Global | The First World War | World_War_I | 07-28
+Alliances had been configured to trigger each other. One event in Sarajevo triggered all of them. Marked as 'must not happen again'.
+The war lasted more than four years and cost the lives of millions of soldiers and civilians.
+
+1928 | 28 September 1928 | Added | Europe | Penicillin | Penicillin | 09-28
+Contamination in a lab dish turned out to be a feature. Tidying up later is now a research method.
+Alexander Fleming noticed that a mould had killed the bacteria around it. It took more than ten years to turn it into a medicine.
+
+1929 | 24 October 1929 | Incident | Americas | The Wall Street crash | Wall_Street_Crash_of_1929 | 10-24
+Numbers stopped going up. Root cause: the belief that they would not.
+Share prices collapsed within days. The Great Depression that followed cost millions of people their jobs.
+
+1939 | 1 September 1939 | Incident | Global | The Second World War | World_War_II | 09-01
+The previous incident had been closed without fixing the cause. This entry has no joke.
+The deadliest war in history cost tens of millions of lives. Nazi Germany murdered six million Jews in the Holocaust, and millions of others.
+
+1945 | 16 July 1945 | Incident | Americas | The Trinity test | Trinity_(nuclear_test) | 07-16
+Users gained access to the energy settings of matter. The knowledge cannot be uninstalled.
+The first nuclear explosion took place in New Mexico. Three weeks later, atomic bombs were used on Hiroshima and Nagasaki.
+
+1945.8 | 24 October 1945 | Added | Global | The United Nations | United_Nations | 10-24
+Global moderation team formed. Five of the moderators can block a decision, including decisions about themselves.
+The UN began with 51 member states and now has 193. Five countries have a veto in the Security Council.
+
+1947 | 16 December 1947 | Added | Americas | The transistor | Transistor | 12-16
+Very small switch released. Users requested a few more.
+The transistor was invented at Bell Labs. A modern chip contains billions of them.
+
+1953 | 25 April 1953 | Added | Europe | The structure of DNA | Molecular_Structure_of_Nucleic_Acids:_A_Structure_for_Deoxyribose_Nucleic_Acid | 04-25
+Source code of living things located. Four letters, no comments.
+James Watson and Francis Crick described the double helix, using X-ray work by Rosalind Franklin, Raymond Gosling and Maurice Wilkins.
+
+1957 | 4 October 1957 | Added | Orbit | Sputnik 1 | Sputnik_1 | 10-04
+First artificial object in orbit. Function: beep.
+The Soviet satellite sent radio signals for three weeks. The launch started the space race.
+
+1961 | 12 April 1961 | Added | Orbit | The first person in space | Vostok_1 | 04-12
+First user left the map and came back. Duration: 108 minutes.
+Yuri Gagarin made one orbit around the Earth. He landed by parachute, separately from his capsule.
+
+1962 | 28 October 1962 | Fixed | Global | The end of the Cuban Missile Crisis | Cuban_Missile_Crisis | 10-28
+Shutdown dialog opened for the whole planet. After 13 days, both administrators pressed 'cancel'.
+The Soviet Union agreed to remove its missiles from Cuba. A direct line between Moscow and Washington followed in 1963.
+
+1969 | 20 July 1969 | Added | Moon | Apollo 11 | Apollo_11 | 07-20
+First transfer to another world completed. Low gravity confirmed. The flag is not waving, please stop reporting this.
+Neil Armstrong and Buzz Aldrin walked on the Moon while Michael Collins stayed in orbit. The flag was held up by a horizontal rod.
+
+1969.8 | 29 October 1969 | Added | Americas | The first message on ARPANET | ARPANET | 10-29
+First message between two distant computers: 'LO'. Intended message: 'LOGIN'. The system crashed after two letters, which set the tone.
+The connection ran between Los Angeles and Stanford. ARPANET grew into the internet.
+
+1977 | 5 September 1977 | Added | Solar System | Voyager 1 | Voyager_1 | 09-05
+Probe sent out with a record of music on board. Still answers messages. Allow two days for a reply.
+Voyager 1 is the most distant object made by people. Its signals travel at the speed of light and need almost a day one way.
+
+1980 | 8 May 1980 | Removed | Global | Smallpox | Smallpox | 05-08
+Smallpox removed from all regions. Cleanest uninstall in the history of medicine.
+The World Health Assembly declared the disease eradicated. It is still the only human disease for which this has been achieved.
+
+1983 | 26 September 1983 | Fixed | Eurasia | A false alarm | 1983_Soviet_nuclear_false_alarm_incident | 09-26
+Alarm reported incoming missiles. One operator judged the alarm to be wrong. The alarm was wrong. No shutdown took place.
+Stanislav Petrov did not trust the warning system and reported a malfunction. Sunlight on clouds had confused the satellites.
+
+1986 | 26 April 1986 | Incident | Europe | Chernobyl | Chernobyl_disaster | 04-26
+Safety test carried out with safety systems switched off.
+Reactor 4 exploded and spread radioactive material across Europe. The area around it is still closed to residents.
+
+1987 | 16 September 1987 | Fixed | Global | The ozone layer | Montreal_Protocol | 09-16
+Hole found in the outer shield. All regions agreed to stop making it. Repair is slow and going to plan.
+The Montreal Protocol banned the substances that broke down the ozone layer. The layer is expected to recover over the course of this century.
+
+1989 | 9 November 1989 | Removed | Europe | The Berlin Wall | Fall_of_the_Berlin_Wall | 11-09
+Barrier removed after a spokesman announced a change too early. Users carried it out themselves that evening.
+Günter Schabowski said by mistake that new travel rules applied immediately. Crowds went to the border and the guards let them through.
+
+1991 | 6 August 1991 | Added | Global | The World Wide Web | World_Wide_Web | 08-06
+Pages can now link to other pages. Intended for physicists. Cats not foreseen.
+Tim Berners-Lee announced his project at CERN to the public. Two years later CERN made it free for everyone to use.
+
+1996 | 5 July 1996 | Added | Europe | Dolly the sheep | Dolly_(sheep) | 07-05
+Copy function confirmed for sheep. General release postponed.
+Dolly was the first mammal cloned from an adult cell. She lived for six years and had six lambs.
+
+1997 | 11 May 1997 | Changed | Global | Deep Blue beats Kasparov | Deep_Blue_versus_Garry_Kasparov | 05-11
+World champion beaten at chess by a computer. Humans kept playing. The computer did not.
+It was the first match lost by a reigning world champion to a computer under tournament rules. IBM retired Deep Blue afterwards.
+
+== 8 | Always online | Since 2000
+
+2000 | 1 January 2000 | Fixed | Global | The millennium bug | Year_2000_problem | 01-01
+Two-digit years repaired worldwide before the deadline. Because nothing went wrong, many users concluded that nothing had been needed.
+Years of work and hundreds of billions of dollars went into preparing computers for the year 2000. Only small problems remained.
+
+2001 | 15 January 2001 | Added | Global | Wikipedia | Wikipedia | 01-15
+Encyclopaedia opened for editing by everyone. Against expectations, this works. Also the source behind this log.
+Wikipedia was started by Jimmy Wales and Larry Sanger. It now exists in more than 300 languages.
+
+2003 | 14 April 2003 | Added | Global | The Human Genome Project | Human_Genome_Project | 04-14
+Source code of humans read out and declared complete. The last eight percent followed in 2022.
+The project took thirteen years. Some repetitive parts could only be read much later, with newer techniques.
+
+2004 | 4 February 2004 | Added | Global | Facebook | Facebook | 02-04
+Friendship now displayed as a number.
+Facebook started as a site for students at Harvard. The like button followed in 2009.
+
+2006 | 24 August 2006 | Changed | Solar System | Pluto | IAU_definition_of_planet | 08-24
+Pluto reclassified as a dwarf planet. Pluto has not been informed.
+The International Astronomical Union defined what a planet is. Pluto does not meet the third condition: it has not cleared its orbit.
+
+2007 | 9 January 2007 | Added | Global | The iPhone | IPhone_(1st_generation) | 01-09
+Everyone given a screen to carry around. Boredom removed. Some users have asked to have it back.
+Apple introduced a telephone with a large touchscreen and hardly any buttons. The rest of the industry followed.
+
+2008 | 15 September 2008 | Incident | Global | Lehman Brothers | Bankruptcy_of_Lehman_Brothers | 09-15
+Risk had been stored inside other risk. When opened, it was all still there. Costs moved to a shared account.
+The bankruptcy of the American bank turned a housing crisis into a worldwide financial crisis. Governments rescued other banks with public money.
+
+2009 | 3 January 2009 | Added | Global | Bitcoin | Bitcoin | 01-03
+Money without an administrator. There is no 'forgot password' button.
+The first block was created by someone using the name Satoshi Nakamoto. Who that is remains unknown.
+
+2012 | 4 July 2012 | Fixed | Europe | The Higgs boson | Higgs_boson | 07-04
+Missing part found where the manual said it would be, 48 years after the manual.
+Two experiments at CERN reported a new particle. Peter Higgs and others had predicted it in 1964.
+
+2015 | 14 July 2015 | Added | Solar System | New Horizons passes Pluto | New_Horizons | 07-14
+Pluto visited for the first time. It turned out to have a heart on it.
+The probe took more than nine years to get there. The heart is a plain of frozen nitrogen, now called Tombaugh Regio.
+
+2015.7 | 14 September 2015 | Added | Universe | Gravitational waves | First_observation_of_gravitational_waves | 09-14
+Microphone for spacetime switched on. First recording: two black holes colliding, more than a billion years ago.
+The LIGO detectors measured a change in length far smaller than a proton. Einstein had predicted such waves in 1916.
+
+2015.9 | 12 December 2015 | Changed | Global | The Paris Agreement | Paris_Agreement | 12-12
+All regions agreed on a lower temperature setting. Agreeing is done. For the lowering, see open issues.
+Countries agreed to keep warming well below 2 degrees Celsius, and to aim for 1.5.
+
+2019 | 10 April 2019 | Added | Universe | The first picture of a black hole | Messier_87 | 04-10
+First image of something that cannot be seen. It is slightly out of focus.
+Telescopes around the world worked together as one. The picture shows glowing gas around the black hole in the galaxy M87.
+
+2020 | 11 March 2020 | Incident | Global | The COVID-19 pandemic | COVID-19_pandemic | 03-11
+Physical contact restricted in most regions. Meetings moved to video, where most of the time was spent asking whether everyone could hear.
+The World Health Organization called the outbreak a pandemic on this day. Millions of people died. The first vaccines were in use within a year.
+
+2021 | 23 March 2021 | Incident | Africa | The Ever Given blocks the Suez Canal | 2021_Suez_Canal_obstruction | 03-23
+One ship parked sideways. World trade waited behind it for six days.
+Hundreds of ships were held up. A small excavator next to the enormous bow became famous overnight.
+
+2021.9 | 25 December 2021 | Added | Solar System | The James Webb Space Telescope | James_Webb_Space_Telescope | 12-25
+Telescope launched folded and assembled itself on the way. 344 parts could each have ended the mission. None did.
+Webb looks at infrared light from a point about 1.5 million kilometres from Earth, and sees some of the earliest galaxies.
+
+2022 | 26 September 2022 | Fixed | Solar System | Pushing an asteroid | Double_Asteroid_Redirection_Test | 09-26
+Tested whether asteroids can be moved. They can. Feature arrives 66 million years late.
+The DART probe crashed on purpose into the small asteroid Dimorphos and shortened its orbit by about half an hour.
+
+2022.9 | 30 November 2022 | Added | Global | ChatGPT | ChatGPT | 11-30
+Machines can now hold a conversation. Homework was affected first.
+The chatbot from OpenAI reached a very large audience within weeks and started a race between technology companies.
+
+2023 | 15 April 2023 | Removed | Europe | Nuclear power in Germany | Nuclear_power_in_Germany | 04-15
+Last three nuclear power plants switched off. The discussion about it remains in operation.
+Germany decided on the final phase-out after the disaster in Fukushima in 2011.
+
+2024 | 20 April 2024 | Fixed | Solar System | Voyager 1 repaired | Voyager_1 | 04-20
+Probe had been sending nonsense for five months. Fixed remotely, on a computer from the 1970s. Your printer remains out of scope.
+One memory chip had failed. Engineers moved the code to other parts of the memory, from about 24 billion kilometres away.
+
+2024.5 | 19 July 2024 | Incident | Global | The CrowdStrike outage | 2024_CrowdStrike-related_IT_outages | 07-19
+Security update protected 8.5 million computers against starting up. It was released on a Friday.
+A faulty update made Windows computers crash all over the world. Flights, hospitals and banks were affected.
+
+2024.8 | 13 October 2024 | Added | Americas | A rocket caught by its tower | SpaceX_Starship | 10-13
+Returning rocket booster caught by its own launch tower, with two arms. Landing legs removed from the parts list.
+On the fifth test flight of Starship, SpaceX caught the 70-metre Super Heavy booster at the first attempt.
+
+2026 | 1 April 2026 | Added | Moon | Artemis II | Artemis_II | 04-01
+Users returned to the neighbourhood of the Moon after more than 53 years. Drove past, did not get out.
+Four astronauts flew around the Moon and back, the first people to travel that far since Apollo 17 in 1972.

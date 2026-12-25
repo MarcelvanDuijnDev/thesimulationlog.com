@@ -1,50 +1,1025 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>The Simulation Log — AI, Technology & Frontier Science</title>
-    <meta name="description" content="Independent tech news publication covering artificial intelligence, space exploration, energy, and scientific discovery.">
-    <link rel="canonical" href="https://thesimulationlog.com/">
-
-    <meta property="og:type"        content="website">
-    <meta property="og:title"       content="The Simulation Log">
-    <meta property="og:description" content="Independent tech news covering AI, space, energy, and scientific discovery.">
-    <meta property="og:url"         content="https://thesimulationlog.com/">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="/style.css">
-    <script src="/js/nav.js"></script>
-    <script src="/js/home.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Simulation Log: history written as a server log</title>
+<meta name="description" content="The history of the universe as a changelog: 113 real events from the Big Bang until now, each with a log line, a short explanation and a source.">
+<link rel="canonical" href="https://thesimulationlog.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Simulation Log">
+<meta property="og:title" content="The Simulation Log: history written as a server log">
+<meta property="og:description" content="The history of the universe as a changelog: 113 real events from the Big Bang until now, each with a log line, a short explanation and a source.">
+<meta property="og:url" content="https://thesimulationlog.com/">
+<meta property="og:image" content="https://thesimulationlog.com/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#131211">
+<link rel="icon" href="/images/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/images/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/css/site.css?v=336f4691">
 </head>
 <body>
-
-<div id="nav-mount"></div>
-
-<main>
-    <div class="page-wrap">
-
-        <!-- Hero article (JS renders here) -->
-        <section id="hero-section" aria-label="Featured story"></section>
-
-        <!-- Latest stories grid -->
-        <div class="section-head">
-            <h2 class="section-title">Latest Stories</h2>
-            <span class="section-count" id="story-count"></span>
-        </div>
-
-        <div class="article-grid" id="article-grid" aria-live="polite">
-            <!-- Injected by home.js -->
-        </div>
-
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="navbar">
+  <div class="container nav-container">
+    <a href="/" class="logo">The Simulation<span> Log</span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="https://aethvion.com">← Aethvion</a></li>
+        <li><a href="/" aria-current="page">Log</a></li>
+        <li><a href="/open-issues">Open issues</a></li>
+        <li><a href="/about">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="intro">
+<div>
+<h1>History, written as a server log</h1>
+<p>What if the universe were a server, and someone had kept the changelog? 113 real events, from the Big Bang until now. The log line is a joke. The explanation under it is true.</p>
+</div>
+<section class="today" id="today" aria-label="Anniversary" hidden><h2></h2></section>
+</div>
+<div class="log-page">
+<nav class="eras" aria-label="Periods">
+<a href="#era-boot">Boot <span>6</span></a>
+<a href="#era-life">Life <span>9</span></a>
+<a href="#era-early-users">Early users <span>4</span></a>
+<a href="#era-settlements">Settlements <span>16</span></a>
+<a href="#era-middle-ages">Middle Ages <span>8</span></a>
+<a href="#era-connected-world">Connected world <span>8</span></a>
+<a href="#era-machines">Machines <span>14</span></a>
+<a href="#era-twentieth-century">Twentieth century <span>25</span></a>
+<a href="#era-always-online">Always online <span>23</span></a>
+</nav>
+<div>
+<div class="tools" role="search">
+<input type="search" id="search" placeholder="Search the log" aria-label="Search the log" autocomplete="off">
+<button type="button" class="btn" id="random">Random entry</button>
+<button type="button" class="btn" id="order">Newest first</button>
+<div class="kinds" role="group" aria-label="Kind of entry">
+<button type="button" class="Added" data-kind="Added" aria-pressed="false">Added</button>
+<button type="button" class="Changed" data-kind="Changed" aria-pressed="false">Changed</button>
+<button type="button" class="Fixed" data-kind="Fixed" aria-pressed="false">Fixed</button>
+<button type="button" class="Removed" data-kind="Removed" aria-pressed="false">Removed</button>
+<button type="button" class="Incident" data-kind="Incident" aria-pressed="false">Incident</button>
+<label class="facts-switch"><input type="checkbox" id="facts" checked> Show what really happened</label>
+</div>
+</div>
+<p class="count" id="count" role="status">113 entries <button type="button" id="clear" hidden>Show all</button></p>
+<div id="log">
+<section class="era" id="era-boot" data-n="0">
+<h2>Boot <small>Before life</small></h2>
+<article class="entry Added" id="the-big-bang" data-kind="Added" data-n="1">
+<p class="stamp"><b>Added</b> <span>13.8 billion years ago</span> <span>Universe</span></p>
+<div>
+<h3><a href="#the-big-bang">The Big Bang</a></h3>
+<p class="line">Executed universe.exe. Physics engine initialised, expansion set to infinite. No rollback available.</p>
+<p class="fact">The universe began expanding from an extremely hot and dense state about 13.8 billion years ago. <a href="https://en.wikipedia.org/wiki/Big_Bang">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="the-first-light" data-kind="Fixed" data-n="2">
+<p class="stamp"><b>Fixed</b> <span>380,000 years later</span> <span>Universe</span></p>
+<div>
+<h3><a href="#the-first-light">The first light</a></h3>
+<p class="line">Removed the fog from the renderer. Light can now travel.</p>
+<p class="fact">After about 380,000 years the universe had cooled enough for atoms to form, and light could move freely. We still measure it as the cosmic microwave background. <a href="https://en.wikipedia.org/wiki/Recombination_(cosmology)">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-first-stars" data-kind="Added" data-n="3">
+<p class="stamp"><b>Added</b> <span>About 13.6 billion years ago</span> <span>Universe</span></p>
+<div>
+<h3><a href="#the-first-stars">The first stars</a></h3>
+<p class="line">Lighting installed. The heavier materials needed for planets, bicycles and tea are being produced inside.</p>
+<p class="fact">The first stars lit up a few hundred million years after the Big Bang. Stars make most elements heavier than helium. <a href="https://en.wikipedia.org/wiki/Stellar_population">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-sun" data-kind="Added" data-n="4">
+<p class="stamp"><b>Added</b> <span>4.6 billion years ago</span> <span>Solar System</span></p>
+<div>
+<h3><a href="#the-sun">The Sun</a></h3>
+<p class="line">Main light source mounted. Expected battery life: ten billion years.</p>
+<p class="fact">The Sun formed from a collapsing cloud of gas and dust. It is now a little less than halfway through its life. <a href="https://en.wikipedia.org/wiki/Formation_and_evolution_of_the_Solar_System">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="earth" data-kind="Added" data-n="5">
+<p class="stamp"><b>Added</b> <span>4.54 billion years ago</span> <span>Solar System</span></p>
+<div>
+<h3><a href="#earth">Earth</a></h3>
+<p class="line">Planetary assets merged. Surface currently hostile to all player classes.</p>
+<p class="fact">Earth formed from material orbiting the young Sun and was largely molten at first. <a href="https://en.wikipedia.org/wiki/History_of_Earth">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-moon" data-kind="Incident" data-n="6">
+<p class="stamp"><b>Incident</b> <span>4.5 billion years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#the-moon">The Moon</a></h3>
+<p class="line">Unplanned collision with object &#x27;Theia&#x27;. Debris reused as a satellite. Tides enabled as a side effect.</p>
+<p class="fact">According to the leading theory, the Moon formed from debris after a body about the size of Mars struck the young Earth. <a href="https://en.wikipedia.org/wiki/Giant-impact_hypothesis">Wikipedia</a></p>
+</div>
+</article>
+</section>
+<section class="era" id="era-life" data-n="1">
+<h2>Life <small>3.5 billion years ago to 3 million years ago</small></h2>
+<article class="entry Added" id="life" data-kind="Added" data-n="7">
+<p class="stamp"><b>Added</b> <span>At least 3.5 billion years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#life">Life</a></h3>
+<p class="line">Self-copying process found running in the oceans. Nobody remembers starting it. Left on.</p>
+<p class="fact">The oldest widely accepted traces of life are about 3.5 billion years old. How it began is still an open question. <a href="https://en.wikipedia.org/wiki/Abiogenesis">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-great-oxidation-event" data-kind="Incident" data-n="8">
+<p class="stamp"><b>Incident</b> <span>2.4 billion years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#the-great-oxidation-event">The Great Oxidation Event</a></h3>
+<p class="line">Cyanobacteria released oxygen without a change request. Toxic to most users at the time. Users adapted or were removed.</p>
+<p class="fact">Oxygen made by photosynthesis built up in the air for the first time and changed the chemistry of the whole planet. <a href="https://en.wikipedia.org/wiki/Great_Oxidation_Event">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="snowball-earth" data-kind="Incident" data-n="9">
+<p class="stamp"><b>Incident</b> <span>717 million years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#snowball-earth">Snowball Earth</a></h3>
+<p class="line">Thermostat stuck at minimum. Screen frozen, in the literal sense.</p>
+<p class="fact">Ice sheets reached the tropics and may have covered nearly the whole planet for tens of millions of years. <a href="https://en.wikipedia.org/wiki/Snowball_Earth">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-cambrian-explosion" data-kind="Added" data-n="10">
+<p class="stamp"><b>Added</b> <span>539 million years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#the-cambrian-explosion">The Cambrian explosion</a></h3>
+<p class="line">Character creator released. Eyes, shells and legs now available. Some early designs withdrawn without comment.</p>
+<p class="fact">Within a relatively short time, most major groups of animals appear in the fossil record. <a href="https://en.wikipedia.org/wiki/Cambrian_explosion">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="plants-on-land" data-kind="Added" data-n="11">
+<p class="stamp"><b>Added</b> <span>About 470 million years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#plants-on-land">Plants on land</a></h3>
+<p class="line">Playable area expanded to include land. Default colour changed to green.</p>
+<p class="fact">Plants related to today&#x27;s mosses and liverworts began to cover the land. <a href="https://en.wikipedia.org/wiki/Evolutionary_history_of_plants">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="fish-with-limbs" data-kind="Changed" data-n="12">
+<p class="stamp"><b>Changed</b> <span>375 million years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#fish-with-limbs">Fish with limbs</a></h3>
+<p class="line">Fish granted limited access to land. Access was never revoked, which explains most of what follows.</p>
+<p class="fact">Tiktaalik is a fossil fish with fins that have the beginnings of a wrist. It belongs to the period in which animals moved onto land. <a href="https://en.wikipedia.org/wiki/Tiktaalik">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-great-dying" data-kind="Incident" data-n="13">
+<p class="stamp"><b>Incident</b> <span>252 million years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#the-great-dying">The Great Dying</a></h3>
+<p class="line">Largest data loss on record. Restored from a very small backup.</p>
+<p class="fact">The Permian–Triassic extinction wiped out most species in the sea and on land. Enormous volcanic eruptions in Siberia are the main suspect. <a href="https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="dinosaurs" data-kind="Added" data-n="14">
+<p class="stamp"><b>Added</b> <span>230 million years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#dinosaurs">Dinosaurs</a></h3>
+<p class="line">Large units introduced as a temporary solution. Kept for over 160 million years.</p>
+<p class="fact">The oldest known dinosaurs lived about 230 million years ago. The first ones were fairly small. <a href="https://en.wikipedia.org/wiki/Dinosaur">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Removed" id="the-end-of-the-dinosaurs" data-kind="Removed" data-n="15">
+<p class="stamp"><b>Removed</b> <span>66 million years ago</span> <span>Earth</span></p>
+<div>
+<h3><a href="#the-end-of-the-dinosaurs">The end of the dinosaurs</a></h3>
+<p class="line">Dinosaur class discontinued after external impact. Birds remain supported as a legacy version. Mammals merged into the main branch.</p>
+<p class="fact">An asteroid of roughly ten kilometres hit what is now Mexico. About three quarters of all species disappeared. <a href="https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event">Wikipedia</a></p>
+</div>
+</article>
+</section>
+<section class="era" id="era-early-users" data-n="2">
+<h2>Early users <small>3.3 million years ago to 10,000 BC</small></h2>
+<article class="entry Added" id="stone-tools" data-kind="Added" data-n="16">
+<p class="stamp"><b>Added</b> <span>3.3 million years ago</span> <span>Africa</span></p>
+<div>
+<h3><a href="#stone-tools">Stone tools</a></h3>
+<p class="line">Inventory slot unlocked. First item: rock. Second item: sharper rock.</p>
+<p class="fact">The oldest known stone tools were found in Lomekwi, Kenya. They are older than our own genus, Homo. <a href="https://en.wikipedia.org/wiki/Stone_tool">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="control-of-fire" data-kind="Added" data-n="17">
+<p class="stamp"><b>Added</b> <span>About 1 million years ago</span> <span>Africa</span></p>
+<div>
+<h3><a href="#control-of-fire">Control of fire</a></h3>
+<p class="line">Crafting menu extended with &#x27;cooked&#x27;. Burn damage enabled by default.</p>
+<p class="fact">Burnt bone and plant ash in Wonderwerk Cave, South Africa, are among the earliest solid evidence that humans used fire. <a href="https://en.wikipedia.org/wiki/Control_of_fire_by_early_humans">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="homo-sapiens" data-kind="Changed" data-n="18">
+<p class="stamp"><b>Changed</b> <span>300,000 years ago</span> <span>Africa</span></p>
+<div>
+<h3><a href="#homo-sapiens">Homo sapiens</a></h3>
+<p class="line">Current player model released. Known issues: back, knees, impatience.</p>
+<p class="fact">The oldest fossils attributed to our species come from Jebel Irhoud, Morocco, and are about 300,000 years old. <a href="https://en.wikipedia.org/wiki/Early_modern_human">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="cave-paintings" data-kind="Added" data-n="19">
+<p class="stamp"><b>Added</b> <span>About 50,000 years ago</span> <span>Asia</span></p>
+<div>
+<h3><a href="#cave-paintings">Cave paintings</a></h3>
+<p class="line">First user-generated content. Comment section not available yet.</p>
+<p class="fact">Some of the oldest known paintings of animals are in caves on the Indonesian island of Sulawesi. <a href="https://en.wikipedia.org/wiki/Cave_painting">Wikipedia</a></p>
+</div>
+</article>
+</section>
+<section class="era" id="era-settlements" data-n="3">
+<h2>Settlements <small>10,000 BC to 476</small></h2>
+<article class="entry Changed" id="farming" data-kind="Changed" data-n="20">
+<p class="stamp"><b>Changed</b> <span>About 10,000 BC</span> <span>Middle East</span></p>
+<div>
+<h3><a href="#farming">Farming</a></h3>
+<p class="line">Walking no longer required to obtain food. Population cap raised. Rent, taxes and Mondays to follow.</p>
+<p class="fact">People in several parts of the world began to grow crops and keep animals, and settled in one place. <a href="https://en.wikipedia.org/wiki/Neolithic_Revolution">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="cats" data-kind="Added" data-n="21">
+<p class="stamp"><b>Added</b> <span>About 7500 BC</span> <span>Middle East</span></p>
+<div>
+<h3><a href="#cats">Cats</a></h3>
+<p class="line">Cats added to settlements. Their settings are read-only.</p>
+<p class="fact">Cats came to farming villages for the mice in the grain. In Cyprus, a cat was buried next to a human about 9,500 years ago. <a href="https://en.wikipedia.org/wiki/Domestication_of_the_cat">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-wheel" data-kind="Added" data-n="22">
+<p class="stamp"><b>Added</b> <span>About 3500 BC</span> <span>Middle East</span></p>
+<div>
+<h3><a href="#the-wheel">The wheel</a></h3>
+<p class="line">Friction issue resolved. Expected to be reinvented regularly.</p>
+<p class="fact">The oldest evidence of wheeled vehicles is from the second half of the fourth millennium BC. <a href="https://en.wikipedia.org/wiki/Wheel">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="writing" data-kind="Added" data-n="23">
+<p class="stamp"><b>Added</b> <span>About 3200 BC</span> <span>Middle East</span></p>
+<div>
+<h3><a href="#writing">Writing</a></h3>
+<p class="line">Memory now persists between generations. First saved files: receipts for grain and beer.</p>
+<p class="fact">Writing developed in Mesopotamia from record-keeping. Many of the earliest clay tablets are administration. <a href="https://en.wikipedia.org/wiki/Cuneiform">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-great-pyramid-of-giza" data-kind="Added" data-n="24">
+<p class="stamp"><b>Added</b> <span>About 2600 BC</span> <span>Africa</span></p>
+<div>
+<h3><a href="#the-great-pyramid-of-giza">The Great Pyramid of Giza</a></h3>
+<p class="line">Large object placed in Giza. No documentation delivered with it. Expect questions.</p>
+<p class="fact">Built as a tomb for Pharaoh Khufu. It was the tallest structure made by people for more than 3,800 years. <a href="https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-code-of-hammurabi" data-kind="Added" data-n="25">
+<p class="stamp"><b>Added</b> <span>About 1750 BC</span> <span>Middle East</span></p>
+<div>
+<h3><a href="#the-code-of-hammurabi">The Code of Hammurabi</a></h3>
+<p class="line">Rules published in a visible place. &#x27;I did not know&#x27; is no longer accepted as a reason.</p>
+<p class="fact">One of the oldest and best preserved legal texts, with about 282 laws carved in stone in Babylon. <a href="https://en.wikipedia.org/wiki/Code_of_Hammurabi">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-bronze-age-collapse" data-kind="Incident" data-n="26">
+<p class="stamp"><b>Incident</b> <span>About 1200 BC</span> <span>Middle East</span></p>
+<div>
+<h3><a href="#the-bronze-age-collapse">The Bronze Age collapse</a></h3>
+<p class="line">Several connected services went down within a few decades. Every log points to another log.</p>
+<p class="fact">Major powers around the eastern Mediterranean fell in a short time. Drought, invasions, earthquakes and broken trade routes are all suspected. <a href="https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-olympic-games" data-kind="Added" data-n="27">
+<p class="stamp"><b>Added</b> <span>776 BC</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-olympic-games">The Olympic Games</a></h3>
+<p class="line">Competitive mode enabled once every four years. Clothing not required.</p>
+<p class="fact">776 BC is the traditional date of the first Olympic Games in Greece. Athletes competed naked. <a href="https://en.wikipedia.org/wiki/Ancient_Olympic_Games">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="democracy-in-athens" data-kind="Changed" data-n="28">
+<p class="stamp"><b>Changed</b> <span>508 BC</span> <span>Europe</span></p>
+<div>
+<h3><a href="#democracy-in-athens">Democracy in Athens</a></h3>
+<p class="line">Voting enabled for a minority of accounts. Women, slaves and foreigners report that the button does nothing. Fix scheduled for much later.</p>
+<p class="fact">Reforms by Cleisthenes laid the basis for government by citizens, which meant free adult men of Athenian descent. <a href="https://en.wikipedia.org/wiki/Athenian_democracy">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="euclids-elements" data-kind="Added" data-n="29">
+<p class="stamp"><b>Added</b> <span>About 300 BC</span> <span>Africa</span></p>
+<div>
+<h3><a href="#euclids-elements">Euclid&#x27;s Elements</a></h3>
+<p class="line">Documentation for space published in thirteen parts. Still in use without major corrections.</p>
+<p class="fact">Euclid&#x27;s book on geometry was used as a textbook for more than two thousand years. <a href="https://en.wikipedia.org/wiki/Euclid's_Elements">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="the-size-of-the-earth" data-kind="Fixed" data-n="30">
+<p class="stamp"><b>Fixed</b> <span>About 240 BC</span> <span>Africa</span></p>
+<div>
+<h3><a href="#the-size-of-the-earth">The size of the Earth</a></h3>
+<p class="line">Map size measured with a stick, a shadow and some arithmetic. The flat version is no longer supported, though a few users still run it.</p>
+<p class="fact">Eratosthenes compared shadows in two Egyptian cities and calculated the circumference of the Earth remarkably well. <a href="https://en.wikipedia.org/wiki/Eratosthenes">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-library-of-alexandria" data-kind="Incident" data-n="31">
+<p class="stamp"><b>Incident</b> <span>48 BC</span> <span>Africa</span></p>
+<div>
+<h3><a href="#the-library-of-alexandria">The Library of Alexandria</a></h3>
+<p class="line">Storage damaged by fire. No off-site copy. The lesson about backups was written on a scroll, which was also lost.</p>
+<p class="fact">A fire during Julius Caesar&#x27;s war in Alexandria may have destroyed part of the library. It mostly declined over centuries. <a href="https://en.wikipedia.org/wiki/Library_of_Alexandria">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Removed" id="julius-caesar" data-kind="Removed" data-n="32" data-day="03-15" data-year="44 BC">
+<p class="stamp"><b>Removed</b> <span>15 March 44 BC</span> <span>Europe</span></p>
+<div>
+<h3><a href="#julius-caesar">Julius Caesar</a></h3>
+<p class="line">Account &#x27;Julius_Caesar&#x27; requested permanent admin rights. Request declined 23 times.</p>
+<p class="fact">A group of senators stabbed Caesar 23 times, a month after he was made dictator for life. The Republic did not come back. <a href="https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="vesuvius" data-kind="Incident" data-n="33">
+<p class="stamp"><b>Incident</b> <span>79</span> <span>Europe</span></p>
+<div>
+<h3><a href="#vesuvius">Vesuvius</a></h3>
+<p class="line">Mountain listed as inactive. The listing was incorrect. Pompeii preserved in its last known state.</p>
+<p class="fact">The eruption buried Pompeii and Herculaneum. Excavations have shown daily life in a Roman town in rare detail. <a href="https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="paper" data-kind="Added" data-n="34">
+<p class="stamp"><b>Added</b> <span>About 105</span> <span>Asia</span></p>
+<div>
+<h3><a href="#paper">Paper</a></h3>
+<p class="line">Lightweight storage format released in China. Replaces bamboo, which did not fold.</p>
+<p class="fact">The court official Cai Lun is traditionally credited with improving paper-making. Older paper has been found as well. <a href="https://en.wikipedia.org/wiki/History_of_paper">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Removed" id="the-western-roman-empire" data-kind="Removed" data-n="35">
+<p class="stamp"><b>Removed</b> <span>476</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-western-roman-empire">The Western Roman Empire</a></h3>
+<p class="line">Central server shut down after long-running maintenance problems. Users moved to many smaller private servers.</p>
+<p class="fact">Odoacer deposed the emperor Romulus Augustulus. The eastern half of the empire carried on for almost a thousand years. <a href="https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire">Wikipedia</a></p>
+</div>
+</article>
+</section>
+<section class="era" id="era-middle-ages" data-n="4">
+<h2>Middle Ages <small>476 to 1492</small></h2>
+<article class="entry Added" id="zero" data-kind="Added" data-n="36">
+<p class="stamp"><b>Added</b> <span>628</span> <span>Asia</span></p>
+<div>
+<h3><a href="#zero">Zero</a></h3>
+<p class="line">Support for nothing added. Dividing by it remains undefined.</p>
+<p class="fact">The Indian mathematician Brahmagupta wrote down rules for calculating with zero. His rule for dividing by zero did not survive. <a href="https://en.wikipedia.org/wiki/Brahmagupta">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="algebra" data-kind="Added" data-n="37">
+<p class="stamp"><b>Added</b> <span>About 820</span> <span>Middle East</span></p>
+<div>
+<h3><a href="#algebra">Algebra</a></h3>
+<p class="line">Unknown values are now allowed. The author&#x27;s name was reused for &#x27;algorithm&#x27;.</p>
+<p class="fact">Al-Khwarizmi wrote his book on solving equations in Baghdad. The word algebra comes from its title. <a href="https://en.wikipedia.org/wiki/Al-Jabr">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="a-star-in-broad-daylight" data-kind="Incident" data-n="38" data-day="07-04" data-year="1054">
+<p class="stamp"><b>Incident</b> <span>4 July 1054</span> <span>Universe</span></p>
+<div>
+<h3><a href="#a-star-in-broad-daylight">A star in broad daylight</a></h3>
+<p class="line">Extra light visible in the daytime sky for 23 days. Ticket closed by itself.</p>
+<p class="fact">Chinese astronomers recorded an exploding star. What is left of it is now called the Crab Nebula. <a href="https://en.wikipedia.org/wiki/SN_1054">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-university-of-bologna" data-kind="Added" data-n="39">
+<p class="stamp"><b>Added</b> <span>1088</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-university-of-bologna">The University of Bologna</a></h3>
+<p class="line">Training environment opened. Students organised themselves and set rules for the teachers.</p>
+<p class="fact">Traditionally seen as the oldest university in continuous operation. Its students hired their own professors. <a href="https://en.wikipedia.org/wiki/University_of_Bologna">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="magna-carta" data-kind="Changed" data-n="40" data-day="06-15" data-year="1215">
+<p class="stamp"><b>Changed</b> <span>15 June 1215</span> <span>Europe</span></p>
+<div>
+<h3><a href="#magna-carta">Magna Carta</a></h3>
+<p class="line">Admin rights of the English king limited in writing. He accepted the terms of service and asked for a rollback within weeks.</p>
+<p class="fact">King John agreed to the charter under pressure from his barons. The Pope annulled it that same summer, but later versions became law. <a href="https://en.wikipedia.org/wiki/Magna_Carta">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-black-death" data-kind="Incident" data-n="41">
+<p class="stamp"><b>Incident</b> <span>1347</span> <span>Eurasia</span></p>
+<div>
+<h3><a href="#the-black-death">The Black Death</a></h3>
+<p class="line">Critical incident across several regions. Cause unknown to everyone, no treatment available. Recovery took generations.</p>
+<p class="fact">The plague killed an estimated third to half of all people in Europe within a few years, and many more elsewhere. <a href="https://en.wikipedia.org/wiki/Black_Death">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-printing-press" data-kind="Added" data-n="42">
+<p class="stamp"><b>Added</b> <span>About 1440</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-printing-press">The printing press</a></h3>
+<p class="line">Copying moved from manual to automatic. Price per copy down, number of opinions up.</p>
+<p class="fact">Johannes Gutenberg combined movable metal type with a press in Mainz. Movable type already existed in China and Korea. <a href="https://en.wikipedia.org/wiki/Printing_press">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="the-fall-of-constantinople" data-kind="Changed" data-n="43" data-day="05-29" data-year="1453">
+<p class="stamp"><b>Changed</b> <span>29 May 1453</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-fall-of-constantinople">The fall of Constantinople</a></h3>
+<p class="line">Server moved to a new owner after more than eleven centuries. City walls are no longer considered sufficient security.</p>
+<p class="fact">The Ottoman army under Mehmed II took the city with the help of large cannons. It was the end of the Eastern Roman Empire. <a href="https://en.wikipedia.org/wiki/Fall_of_Constantinople">Wikipedia</a></p>
+</div>
+</article>
+</section>
+<section class="era" id="era-connected-world" data-n="5">
+<h2>Connected world <small>1492 to 1760</small></h2>
+<article class="entry Changed" id="columbus-reaches-the-americas" data-kind="Changed" data-n="44" data-day="10-12" data-year="1492">
+<p class="stamp"><b>Changed</b> <span>12 October 1492</span> <span>Americas</span></p>
+<div>
+<h3><a href="#columbus-reaches-the-americas">Columbus reaches the Americas</a></h3>
+<p class="line">Two halves of the map connected. The user responsible reported arriving somewhere else.</p>
+<p class="fact">Columbus thought he had reached Asia. For the people who already lived there, the consequences were catastrophic. <a href="https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-first-trip-around-the-world" data-kind="Added" data-n="45" data-day="09-06" data-year="1522">
+<p class="stamp"><b>Added</b> <span>6 September 1522</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-first-trip-around-the-world">The first trip around the world</a></h3>
+<p class="line">First full lap of the map completed. Five ships sent, one returned.</p>
+<p class="fact">Magellan was killed on the way. Juan Sebastián Elcano brought the ship Victoria home with 18 men on board. <a href="https://en.wikipedia.org/wiki/Magellan_expedition">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="copernicus-moves-the-earth" data-kind="Fixed" data-n="46">
+<p class="stamp"><b>Fixed</b> <span>1543</span> <span>Europe</span></p>
+<div>
+<h3><a href="#copernicus-moves-the-earth">Copernicus moves the Earth</a></h3>
+<p class="line">Corrected a reference point: Earth is no longer the centre of everything. Several administrators appealed.</p>
+<p class="fact">Copernicus described a system in which the planets move around the Sun. His book came out in the year he died. <a href="https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="the-gregorian-calendar" data-kind="Fixed" data-n="47" data-day="10-15" data-year="1582">
+<p class="stamp"><b>Fixed</b> <span>15 October 1582</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-gregorian-calendar">The Gregorian calendar</a></h3>
+<p class="line">Clock drift corrected. The day after 4 October was 15 October. Lost days were not refunded.</p>
+<p class="fact">Pope Gregory XIII skipped ten days to bring the calendar back in line with the seasons. Some countries followed centuries later. <a href="https://en.wikipedia.org/wiki/Gregorian_calendar">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="shares-for-everyone" data-kind="Added" data-n="48" data-day="03-20" data-year="1602">
+<p class="stamp"><b>Added</b> <span>20 March 1602</span> <span>Europe</span></p>
+<div>
+<h3><a href="#shares-for-everyone">Shares for everyone</a></h3>
+<p class="line">Ownership can now be cut into small pieces. So can responsibility.</p>
+<p class="fact">The Dutch East India Company raised money from the public through shares, which could be traded in Amsterdam. Its trade was built on violence as well. <a href="https://en.wikipedia.org/wiki/Dutch_East_India_Company">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="galileo-sees-moons-around-jupiter" data-kind="Added" data-n="49" data-day="01-07" data-year="1610">
+<p class="stamp"><b>Added</b> <span>7 January 1610</span> <span>Europe</span></p>
+<div>
+<h3><a href="#galileo-sees-moons-around-jupiter">Galileo sees moons around Jupiter</a></h3>
+<p class="line">Zoom function released. First finding: other planets have moons too. Reporter later placed under restrictions.</p>
+<p class="fact">With his own telescope, Galileo saw what turned out to be four moons. In 1633 he was put under house arrest for his views. <a href="https://en.wikipedia.org/wiki/Galilean_moons">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="tulip-mania" data-kind="Incident" data-n="50">
+<p class="stamp"><b>Incident</b> <span>February 1637</span> <span>Europe</span></p>
+<div>
+<h3><a href="#tulip-mania">Tulip mania</a></h3>
+<p class="line">Flower priced as a house. Price corrected in February. The flower was fine.</p>
+<p class="fact">Prices for tulip bulbs in the Dutch Republic rose to extremes and then collapsed. The damage to the economy was probably smaller than the story says. <a href="https://en.wikipedia.org/wiki/Tulip_mania">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="newtons-principia" data-kind="Added" data-n="51" data-day="07-05" data-year="1687">
+<p class="stamp"><b>Added</b> <span>5 July 1687</span> <span>Europe</span></p>
+<div>
+<h3><a href="#newtons-principia">Newton&#x27;s Principia</a></h3>
+<p class="line">Gravity documented. It had been running for some time.</p>
+<p class="fact">Isaac Newton described the laws of motion and gravity in one book, for apples and planets alike. <a href="https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica">Wikipedia</a></p>
+</div>
+</article>
+</section>
+<section class="era" id="era-machines" data-n="6">
+<h2>Machines <small>1760 to 1900</small></h2>
+<article class="entry Changed" id="watts-steam-engine" data-kind="Changed" data-n="52">
+<p class="stamp"><b>Changed</b> <span>1769</span> <span>Europe</span></p>
+<div>
+<h3><a href="#watts-steam-engine">Watt&#x27;s steam engine</a></h3>
+<p class="line">Muscle replaced by steam in selected processes. For the side effect on the atmosphere, see open issues.</p>
+<p class="fact">James Watt patented a steam engine that wasted far less fuel. It became one of the motors of the Industrial Revolution. <a href="https://en.wikipedia.org/wiki/Watt_steam_engine">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="the-declaration-of-independence" data-kind="Changed" data-n="53" data-day="07-04" data-year="1776">
+<p class="stamp"><b>Changed</b> <span>4 July 1776</span> <span>Americas</span></p>
+<div>
+<h3><a href="#the-declaration-of-independence">The Declaration of Independence</a></h3>
+<p class="line">Thirteen accounts left the group and wrote their own terms. Several of the listed rights were not yet enabled for everyone.</p>
+<p class="fact">The American colonies broke away from Great Britain. Slavery continued in the new country for almost ninety years. <a href="https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="the-french-revolution" data-kind="Changed" data-n="54" data-day="07-14" data-year="1789">
+<p class="stamp"><b>Changed</b> <span>14 July 1789</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-french-revolution">The French Revolution</a></h3>
+<p class="line">Admin rights revoked from below. The metric system was included in a later release.</p>
+<p class="fact">The storming of the Bastille became the symbol of the revolution. The metric system was adopted in France in 1795. <a href="https://en.wikipedia.org/wiki/French_Revolution">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-first-vaccine" data-kind="Added" data-n="55" data-day="05-14" data-year="1796">
+<p class="stamp"><b>Added</b> <span>14 May 1796</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-first-vaccine">The first vaccine</a></h3>
+<p class="line">Immune system now accepts practice files.</p>
+<p class="fact">Edward Jenner protected a boy against smallpox with material from cowpox. The word vaccine comes from the Latin for cow. <a href="https://en.wikipedia.org/wiki/Smallpox_vaccine">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-year-without-a-summer" data-kind="Incident" data-n="56">
+<p class="stamp"><b>Incident</b> <span>1816</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-year-without-a-summer">The year without a summer</a></h3>
+<p class="line">Summer failed to load in Europe and North America. Cause: one volcano. A group of writers stuck indoors delivered &#x27;Frankenstein&#x27;.</p>
+<p class="fact">The eruption of Mount Tambora in 1815 cooled the climate. Harvests failed and food became scarce. <a href="https://en.wikipedia.org/wiki/Year_Without_a_Summer">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-railway" data-kind="Added" data-n="57" data-day="09-27" data-year="1825">
+<p class="stamp"><b>Added</b> <span>27 September 1825</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-railway">The railway</a></h3>
+<p class="line">Travel time reduced. Delays introduced in the same version.</p>
+<p class="fact">The Stockton and Darlington Railway in England was the first public railway to use steam locomotives. <a href="https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Removed" id="slavery-in-the-british-empire" data-kind="Removed" data-n="58" data-day="08-28" data-year="1833">
+<p class="stamp"><b>Removed</b> <span>28 August 1833</span> <span>Europe</span></p>
+<div>
+<h3><a href="#slavery-in-the-british-empire">Slavery in the British Empire</a></h3>
+<p class="line">Practice removed from most of the empire. It should never have been released. Removal elsewhere took decades longer.</p>
+<p class="fact">The law paid compensation, but to the slave owners and not to the people who had been enslaved. <a href="https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-first-published-program" data-kind="Added" data-n="59">
+<p class="stamp"><b>Added</b> <span>1843</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-first-published-program">The first published program</a></h3>
+<p class="line">Program delivered for a machine that did not exist. Still the only software project to finish before the hardware.</p>
+<p class="fact">Ada Lovelace published a method for Charles Babbage&#x27;s Analytical Engine to calculate Bernoulli numbers. The engine was never built. <a href="https://en.wikipedia.org/wiki/Note_G">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-carrington-event" data-kind="Incident" data-n="60" data-day="09-01" data-year="1859">
+<p class="stamp"><b>Incident</b> <span>1 September 1859</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-carrington-event">The Carrington Event</a></h3>
+<p class="line">Solar storm. Some telegraphs kept working with the batteries removed. Most equipment that could have failed had not been invented.</p>
+<p class="fact">The strongest solar storm on record caused auroras close to the tropics. A similar storm today could damage power grids and satellites. <a href="https://en.wikipedia.org/wiki/Carrington_Event">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="on-the-origin-of-species" data-kind="Added" data-n="61" data-day="11-24" data-year="1859">
+<p class="stamp"><b>Added</b> <span>24 November 1859</span> <span>Global</span></p>
+<div>
+<h3><a href="#on-the-origin-of-species">On the Origin of Species</a></h3>
+<p class="line">Changelog of life published. The process turns out to run without supervision.</p>
+<p class="fact">Charles Darwin explained how species change through natural selection. The first print run was taken up by booksellers on the first day. <a href="https://en.wikipedia.org/wiki/On_the_Origin_of_Species">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-telephone" data-kind="Added" data-n="62" data-day="03-10" data-year="1876">
+<p class="stamp"><b>Added</b> <span>10 March 1876</span> <span>Americas</span></p>
+<div>
+<h3><a href="#the-telephone">The telephone</a></h3>
+<p class="line">Voice calls enabled. The first call was a request to come over in person.</p>
+<p class="fact">Alexander Graham Bell said to his assistant: &quot;Mr. Watson, come here, I want to see you.&quot; <a href="https://en.wikipedia.org/wiki/Telephone">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="a-light-bulb-that-lasts" data-kind="Changed" data-n="63">
+<p class="stamp"><b>Changed</b> <span>1879</span> <span>Americas</span></p>
+<div>
+<h3><a href="#a-light-bulb-that-lasts">A light bulb that lasts</a></h3>
+<p class="line">Night made optional.</p>
+<p class="fact">Many inventors had made electric lamps. Thomas Edison&#x27;s team made one that burned long enough to be useful at home. <a href="https://en.wikipedia.org/wiki/Incandescent_light_bulb">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="women-vote-in-new-zealand" data-kind="Fixed" data-n="64" data-day="09-19" data-year="1893">
+<p class="stamp"><b>Fixed</b> <span>19 September 1893</span> <span>Oceania</span></p>
+<div>
+<h3><a href="#women-vote-in-new-zealand">Women vote in New Zealand</a></h3>
+<p class="line">Voting button repaired for women in one region. Report had been open since 508 BC.</p>
+<p class="fact">New Zealand was the first self-governing country where women could vote in parliamentary elections. <a href="https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="x-rays" data-kind="Added" data-n="65" data-day="11-08" data-year="1895">
+<p class="stamp"><b>Added</b> <span>8 November 1895</span> <span>Europe</span></p>
+<div>
+<h3><a href="#x-rays">X-rays</a></h3>
+<p class="line">Transparency setting found by accident. First public demonstration: a hand, with ring.</p>
+<p class="fact">Wilhelm Röntgen saw a screen light up while testing electricity in a glass tube. He made an image of his wife&#x27;s hand weeks later. <a href="https://en.wikipedia.org/wiki/X-ray">Wikipedia</a></p>
+</div>
+</article>
+</section>
+<section class="era" id="era-twentieth-century" data-n="7">
+<h2>Twentieth century <small>1900 to 2000</small></h2>
+<article class="entry Added" id="the-wright-brothers-fly" data-kind="Added" data-n="66" data-day="12-17" data-year="1903">
+<p class="stamp"><b>Added</b> <span>17 December 1903</span> <span>Americas</span></p>
+<div>
+<h3><a href="#the-wright-brothers-fly">The Wright brothers fly</a></h3>
+<p class="line">Flight enabled for 12 seconds. Legroom not yet an issue.</p>
+<p class="fact">Orville Wright flew 37 metres at Kitty Hawk. The fourth and longest flight of that day took 59 seconds. <a href="https://en.wikipedia.org/wiki/Wright_Flyer">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="special-relativity" data-kind="Changed" data-n="67">
+<p class="stamp"><b>Changed</b> <span>1905</span> <span>Universe</span></p>
+<div>
+<h3><a href="#special-relativity">Special relativity</a></h3>
+<p class="line">Time is no longer a global variable.</p>
+<p class="fact">Albert Einstein, then working at the patent office in Bern, showed that time passes differently for observers who move differently. <a href="https://en.wikipedia.org/wiki/Special_relativity">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-titanic" data-kind="Incident" data-n="68" data-day="04-15" data-year="1912">
+<p class="stamp"><b>Incident</b> <span>15 April 1912</span> <span>Atlantic</span></p>
+<div>
+<h3><a href="#the-titanic">The Titanic</a></h3>
+<p class="line">Ship listed as practically unsinkable. Listing removed. Rules for lifeboats and radio watch updated for all ships.</p>
+<p class="fact">The Titanic hit an iceberg on its first voyage. About 1,500 people died. There was room in the lifeboats for only about half of those on board. <a href="https://en.wikipedia.org/wiki/Titanic">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-first-world-war" data-kind="Incident" data-n="69" data-day="07-28" data-year="1914">
+<p class="stamp"><b>Incident</b> <span>28 July 1914</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-first-world-war">The First World War</a></h3>
+<p class="line">Alliances had been configured to trigger each other. One event in Sarajevo triggered all of them. Marked as &#x27;must not happen again&#x27;.</p>
+<p class="fact">The war lasted more than four years and cost the lives of millions of soldiers and civilians. <a href="https://en.wikipedia.org/wiki/World_War_I">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="penicillin" data-kind="Added" data-n="70" data-day="09-28" data-year="1928">
+<p class="stamp"><b>Added</b> <span>28 September 1928</span> <span>Europe</span></p>
+<div>
+<h3><a href="#penicillin">Penicillin</a></h3>
+<p class="line">Contamination in a lab dish turned out to be a feature. Tidying up later is now a research method.</p>
+<p class="fact">Alexander Fleming noticed that a mould had killed the bacteria around it. It took more than ten years to turn it into a medicine. <a href="https://en.wikipedia.org/wiki/Penicillin">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-wall-street-crash" data-kind="Incident" data-n="71" data-day="10-24" data-year="1929">
+<p class="stamp"><b>Incident</b> <span>24 October 1929</span> <span>Americas</span></p>
+<div>
+<h3><a href="#the-wall-street-crash">The Wall Street crash</a></h3>
+<p class="line">Numbers stopped going up. Root cause: the belief that they would not.</p>
+<p class="fact">Share prices collapsed within days. The Great Depression that followed cost millions of people their jobs. <a href="https://en.wikipedia.org/wiki/Wall_Street_Crash_of_1929">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-second-world-war" data-kind="Incident" data-n="72" data-day="09-01" data-year="1939">
+<p class="stamp"><b>Incident</b> <span>1 September 1939</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-second-world-war">The Second World War</a></h3>
+<p class="line">The previous incident had been closed without fixing the cause. This entry has no joke.</p>
+<p class="fact">The deadliest war in history cost tens of millions of lives. Nazi Germany murdered six million Jews in the Holocaust, and millions of others. <a href="https://en.wikipedia.org/wiki/World_War_II">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-trinity-test" data-kind="Incident" data-n="73" data-day="07-16" data-year="1945">
+<p class="stamp"><b>Incident</b> <span>16 July 1945</span> <span>Americas</span></p>
+<div>
+<h3><a href="#the-trinity-test">The Trinity test</a></h3>
+<p class="line">Users gained access to the energy settings of matter. The knowledge cannot be uninstalled.</p>
+<p class="fact">The first nuclear explosion took place in New Mexico. Three weeks later, atomic bombs were used on Hiroshima and Nagasaki. <a href="https://en.wikipedia.org/wiki/Trinity_(nuclear_test)">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-united-nations" data-kind="Added" data-n="74" data-day="10-24" data-year="1945">
+<p class="stamp"><b>Added</b> <span>24 October 1945</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-united-nations">The United Nations</a></h3>
+<p class="line">Global moderation team formed. Five of the moderators can block a decision, including decisions about themselves.</p>
+<p class="fact">The UN began with 51 member states and now has 193. Five countries have a veto in the Security Council. <a href="https://en.wikipedia.org/wiki/United_Nations">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-transistor" data-kind="Added" data-n="75" data-day="12-16" data-year="1947">
+<p class="stamp"><b>Added</b> <span>16 December 1947</span> <span>Americas</span></p>
+<div>
+<h3><a href="#the-transistor">The transistor</a></h3>
+<p class="line">Very small switch released. Users requested a few more.</p>
+<p class="fact">The transistor was invented at Bell Labs. A modern chip contains billions of them. <a href="https://en.wikipedia.org/wiki/Transistor">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-structure-of-dna" data-kind="Added" data-n="76" data-day="04-25" data-year="1953">
+<p class="stamp"><b>Added</b> <span>25 April 1953</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-structure-of-dna">The structure of DNA</a></h3>
+<p class="line">Source code of living things located. Four letters, no comments.</p>
+<p class="fact">James Watson and Francis Crick described the double helix, using X-ray work by Rosalind Franklin, Raymond Gosling and Maurice Wilkins. <a href="https://en.wikipedia.org/wiki/Molecular_Structure_of_Nucleic_Acids:_A_Structure_for_Deoxyribose_Nucleic_Acid">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="sputnik-1" data-kind="Added" data-n="77" data-day="10-04" data-year="1957">
+<p class="stamp"><b>Added</b> <span>4 October 1957</span> <span>Orbit</span></p>
+<div>
+<h3><a href="#sputnik-1">Sputnik 1</a></h3>
+<p class="line">First artificial object in orbit. Function: beep.</p>
+<p class="fact">The Soviet satellite sent radio signals for three weeks. The launch started the space race. <a href="https://en.wikipedia.org/wiki/Sputnik_1">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-first-person-in-space" data-kind="Added" data-n="78" data-day="04-12" data-year="1961">
+<p class="stamp"><b>Added</b> <span>12 April 1961</span> <span>Orbit</span></p>
+<div>
+<h3><a href="#the-first-person-in-space">The first person in space</a></h3>
+<p class="line">First user left the map and came back. Duration: 108 minutes.</p>
+<p class="fact">Yuri Gagarin made one orbit around the Earth. He landed by parachute, separately from his capsule. <a href="https://en.wikipedia.org/wiki/Vostok_1">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="the-end-of-the-cuban-missile-crisis" data-kind="Fixed" data-n="79" data-day="10-28" data-year="1962">
+<p class="stamp"><b>Fixed</b> <span>28 October 1962</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-end-of-the-cuban-missile-crisis">The end of the Cuban Missile Crisis</a></h3>
+<p class="line">Shutdown dialog opened for the whole planet. After 13 days, both administrators pressed &#x27;cancel&#x27;.</p>
+<p class="fact">The Soviet Union agreed to remove its missiles from Cuba. A direct line between Moscow and Washington followed in 1963. <a href="https://en.wikipedia.org/wiki/Cuban_Missile_Crisis">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="apollo-11" data-kind="Added" data-n="80" data-day="07-20" data-year="1969">
+<p class="stamp"><b>Added</b> <span>20 July 1969</span> <span>Moon</span></p>
+<div>
+<h3><a href="#apollo-11">Apollo 11</a></h3>
+<p class="line">First transfer to another world completed. Low gravity confirmed. The flag is not waving, please stop reporting this.</p>
+<p class="fact">Neil Armstrong and Buzz Aldrin walked on the Moon while Michael Collins stayed in orbit. The flag was held up by a horizontal rod. <a href="https://en.wikipedia.org/wiki/Apollo_11">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-first-message-on-arpanet" data-kind="Added" data-n="81" data-day="10-29" data-year="1969">
+<p class="stamp"><b>Added</b> <span>29 October 1969</span> <span>Americas</span></p>
+<div>
+<h3><a href="#the-first-message-on-arpanet">The first message on ARPANET</a></h3>
+<p class="line">First message between two distant computers: &#x27;LO&#x27;. Intended message: &#x27;LOGIN&#x27;. The system crashed after two letters, which set the tone.</p>
+<p class="fact">The connection ran between Los Angeles and Stanford. ARPANET grew into the internet. <a href="https://en.wikipedia.org/wiki/ARPANET">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="voyager-1" data-kind="Added" data-n="82" data-day="09-05" data-year="1977">
+<p class="stamp"><b>Added</b> <span>5 September 1977</span> <span>Solar System</span></p>
+<div>
+<h3><a href="#voyager-1">Voyager 1</a></h3>
+<p class="line">Probe sent out with a record of music on board. Still answers messages. Allow two days for a reply.</p>
+<p class="fact">Voyager 1 is the most distant object made by people. Its signals travel at the speed of light and need almost a day one way. <a href="https://en.wikipedia.org/wiki/Voyager_1">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Removed" id="smallpox" data-kind="Removed" data-n="83" data-day="05-08" data-year="1980">
+<p class="stamp"><b>Removed</b> <span>8 May 1980</span> <span>Global</span></p>
+<div>
+<h3><a href="#smallpox">Smallpox</a></h3>
+<p class="line">Smallpox removed from all regions. Cleanest uninstall in the history of medicine.</p>
+<p class="fact">The World Health Assembly declared the disease eradicated. It is still the only human disease for which this has been achieved. <a href="https://en.wikipedia.org/wiki/Smallpox">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="a-false-alarm" data-kind="Fixed" data-n="84" data-day="09-26" data-year="1983">
+<p class="stamp"><b>Fixed</b> <span>26 September 1983</span> <span>Eurasia</span></p>
+<div>
+<h3><a href="#a-false-alarm">A false alarm</a></h3>
+<p class="line">Alarm reported incoming missiles. One operator judged the alarm to be wrong. The alarm was wrong. No shutdown took place.</p>
+<p class="fact">Stanislav Petrov did not trust the warning system and reported a malfunction. Sunlight on clouds had confused the satellites. <a href="https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="chernobyl" data-kind="Incident" data-n="85" data-day="04-26" data-year="1986">
+<p class="stamp"><b>Incident</b> <span>26 April 1986</span> <span>Europe</span></p>
+<div>
+<h3><a href="#chernobyl">Chernobyl</a></h3>
+<p class="line">Safety test carried out with safety systems switched off.</p>
+<p class="fact">Reactor 4 exploded and spread radioactive material across Europe. The area around it is still closed to residents. <a href="https://en.wikipedia.org/wiki/Chernobyl_disaster">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="the-ozone-layer" data-kind="Fixed" data-n="86" data-day="09-16" data-year="1987">
+<p class="stamp"><b>Fixed</b> <span>16 September 1987</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-ozone-layer">The ozone layer</a></h3>
+<p class="line">Hole found in the outer shield. All regions agreed to stop making it. Repair is slow and going to plan.</p>
+<p class="fact">The Montreal Protocol banned the substances that broke down the ozone layer. The layer is expected to recover over the course of this century. <a href="https://en.wikipedia.org/wiki/Montreal_Protocol">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Removed" id="the-berlin-wall" data-kind="Removed" data-n="87" data-day="11-09" data-year="1989">
+<p class="stamp"><b>Removed</b> <span>9 November 1989</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-berlin-wall">The Berlin Wall</a></h3>
+<p class="line">Barrier removed after a spokesman announced a change too early. Users carried it out themselves that evening.</p>
+<p class="fact">Günter Schabowski said by mistake that new travel rules applied immediately. Crowds went to the border and the guards let them through. <a href="https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-world-wide-web" data-kind="Added" data-n="88" data-day="08-06" data-year="1991">
+<p class="stamp"><b>Added</b> <span>6 August 1991</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-world-wide-web">The World Wide Web</a></h3>
+<p class="line">Pages can now link to other pages. Intended for physicists. Cats not foreseen.</p>
+<p class="fact">Tim Berners-Lee announced his project at CERN to the public. Two years later CERN made it free for everyone to use. <a href="https://en.wikipedia.org/wiki/World_Wide_Web">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="dolly-the-sheep" data-kind="Added" data-n="89" data-day="07-05" data-year="1996">
+<p class="stamp"><b>Added</b> <span>5 July 1996</span> <span>Europe</span></p>
+<div>
+<h3><a href="#dolly-the-sheep">Dolly the sheep</a></h3>
+<p class="line">Copy function confirmed for sheep. General release postponed.</p>
+<p class="fact">Dolly was the first mammal cloned from an adult cell. She lived for six years and had six lambs. <a href="https://en.wikipedia.org/wiki/Dolly_(sheep)">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="deep-blue-beats-kasparov" data-kind="Changed" data-n="90" data-day="05-11" data-year="1997">
+<p class="stamp"><b>Changed</b> <span>11 May 1997</span> <span>Global</span></p>
+<div>
+<h3><a href="#deep-blue-beats-kasparov">Deep Blue beats Kasparov</a></h3>
+<p class="line">World champion beaten at chess by a computer. Humans kept playing. The computer did not.</p>
+<p class="fact">It was the first match lost by a reigning world champion to a computer under tournament rules. IBM retired Deep Blue afterwards. <a href="https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov">Wikipedia</a></p>
+</div>
+</article>
+</section>
+<section class="era" id="era-always-online" data-n="8">
+<h2>Always online <small>Since 2000</small></h2>
+<article class="entry Fixed" id="the-millennium-bug" data-kind="Fixed" data-n="91" data-day="01-01" data-year="2000">
+<p class="stamp"><b>Fixed</b> <span>1 January 2000</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-millennium-bug">The millennium bug</a></h3>
+<p class="line">Two-digit years repaired worldwide before the deadline. Because nothing went wrong, many users concluded that nothing had been needed.</p>
+<p class="fact">Years of work and hundreds of billions of dollars went into preparing computers for the year 2000. Only small problems remained. <a href="https://en.wikipedia.org/wiki/Year_2000_problem">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="wikipedia" data-kind="Added" data-n="92" data-day="01-15" data-year="2001">
+<p class="stamp"><b>Added</b> <span>15 January 2001</span> <span>Global</span></p>
+<div>
+<h3><a href="#wikipedia">Wikipedia</a></h3>
+<p class="line">Encyclopaedia opened for editing by everyone. Against expectations, this works. Also the source behind this log.</p>
+<p class="fact">Wikipedia was started by Jimmy Wales and Larry Sanger. It now exists in more than 300 languages. <a href="https://en.wikipedia.org/wiki/Wikipedia">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-human-genome-project" data-kind="Added" data-n="93" data-day="04-14" data-year="2003">
+<p class="stamp"><b>Added</b> <span>14 April 2003</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-human-genome-project">The Human Genome Project</a></h3>
+<p class="line">Source code of humans read out and declared complete. The last eight percent followed in 2022.</p>
+<p class="fact">The project took thirteen years. Some repetitive parts could only be read much later, with newer techniques. <a href="https://en.wikipedia.org/wiki/Human_Genome_Project">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="facebook" data-kind="Added" data-n="94" data-day="02-04" data-year="2004">
+<p class="stamp"><b>Added</b> <span>4 February 2004</span> <span>Global</span></p>
+<div>
+<h3><a href="#facebook">Facebook</a></h3>
+<p class="line">Friendship now displayed as a number.</p>
+<p class="fact">Facebook started as a site for students at Harvard. The like button followed in 2009. <a href="https://en.wikipedia.org/wiki/Facebook">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="pluto" data-kind="Changed" data-n="95" data-day="08-24" data-year="2006">
+<p class="stamp"><b>Changed</b> <span>24 August 2006</span> <span>Solar System</span></p>
+<div>
+<h3><a href="#pluto">Pluto</a></h3>
+<p class="line">Pluto reclassified as a dwarf planet. Pluto has not been informed.</p>
+<p class="fact">The International Astronomical Union defined what a planet is. Pluto does not meet the third condition: it has not cleared its orbit. <a href="https://en.wikipedia.org/wiki/IAU_definition_of_planet">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-iphone" data-kind="Added" data-n="96" data-day="01-09" data-year="2007">
+<p class="stamp"><b>Added</b> <span>9 January 2007</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-iphone">The iPhone</a></h3>
+<p class="line">Everyone given a screen to carry around. Boredom removed. Some users have asked to have it back.</p>
+<p class="fact">Apple introduced a telephone with a large touchscreen and hardly any buttons. The rest of the industry followed. <a href="https://en.wikipedia.org/wiki/IPhone_(1st_generation)">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="lehman-brothers" data-kind="Incident" data-n="97" data-day="09-15" data-year="2008">
+<p class="stamp"><b>Incident</b> <span>15 September 2008</span> <span>Global</span></p>
+<div>
+<h3><a href="#lehman-brothers">Lehman Brothers</a></h3>
+<p class="line">Risk had been stored inside other risk. When opened, it was all still there. Costs moved to a shared account.</p>
+<p class="fact">The bankruptcy of the American bank turned a housing crisis into a worldwide financial crisis. Governments rescued other banks with public money. <a href="https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="bitcoin" data-kind="Added" data-n="98" data-day="01-03" data-year="2009">
+<p class="stamp"><b>Added</b> <span>3 January 2009</span> <span>Global</span></p>
+<div>
+<h3><a href="#bitcoin">Bitcoin</a></h3>
+<p class="line">Money without an administrator. There is no &#x27;forgot password&#x27; button.</p>
+<p class="fact">The first block was created by someone using the name Satoshi Nakamoto. Who that is remains unknown. <a href="https://en.wikipedia.org/wiki/Bitcoin">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="the-higgs-boson" data-kind="Fixed" data-n="99" data-day="07-04" data-year="2012">
+<p class="stamp"><b>Fixed</b> <span>4 July 2012</span> <span>Europe</span></p>
+<div>
+<h3><a href="#the-higgs-boson">The Higgs boson</a></h3>
+<p class="line">Missing part found where the manual said it would be, 48 years after the manual.</p>
+<p class="fact">Two experiments at CERN reported a new particle. Peter Higgs and others had predicted it in 1964. <a href="https://en.wikipedia.org/wiki/Higgs_boson">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="new-horizons-passes-pluto" data-kind="Added" data-n="100" data-day="07-14" data-year="2015">
+<p class="stamp"><b>Added</b> <span>14 July 2015</span> <span>Solar System</span></p>
+<div>
+<h3><a href="#new-horizons-passes-pluto">New Horizons passes Pluto</a></h3>
+<p class="line">Pluto visited for the first time. It turned out to have a heart on it.</p>
+<p class="fact">The probe took more than nine years to get there. The heart is a plain of frozen nitrogen, now called Tombaugh Regio. <a href="https://en.wikipedia.org/wiki/New_Horizons">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="gravitational-waves" data-kind="Added" data-n="101" data-day="09-14" data-year="2015">
+<p class="stamp"><b>Added</b> <span>14 September 2015</span> <span>Universe</span></p>
+<div>
+<h3><a href="#gravitational-waves">Gravitational waves</a></h3>
+<p class="line">Microphone for spacetime switched on. First recording: two black holes colliding, more than a billion years ago.</p>
+<p class="fact">The LIGO detectors measured a change in length far smaller than a proton. Einstein had predicted such waves in 1916. <a href="https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Changed" id="the-paris-agreement" data-kind="Changed" data-n="102" data-day="12-12" data-year="2015">
+<p class="stamp"><b>Changed</b> <span>12 December 2015</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-paris-agreement">The Paris Agreement</a></h3>
+<p class="line">All regions agreed on a lower temperature setting. Agreeing is done. For the lowering, see open issues.</p>
+<p class="fact">Countries agreed to keep warming well below 2 degrees Celsius, and to aim for 1.5. <a href="https://en.wikipedia.org/wiki/Paris_Agreement">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-first-picture-of-a-black-hole" data-kind="Added" data-n="103" data-day="04-10" data-year="2019">
+<p class="stamp"><b>Added</b> <span>10 April 2019</span> <span>Universe</span></p>
+<div>
+<h3><a href="#the-first-picture-of-a-black-hole">The first picture of a black hole</a></h3>
+<p class="line">First image of something that cannot be seen. It is slightly out of focus.</p>
+<p class="fact">Telescopes around the world worked together as one. The picture shows glowing gas around the black hole in the galaxy M87. <a href="https://en.wikipedia.org/wiki/Messier_87">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-covid-19-pandemic" data-kind="Incident" data-n="104" data-day="03-11" data-year="2020">
+<p class="stamp"><b>Incident</b> <span>11 March 2020</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-covid-19-pandemic">The COVID-19 pandemic</a></h3>
+<p class="line">Physical contact restricted in most regions. Meetings moved to video, where most of the time was spent asking whether everyone could hear.</p>
+<p class="fact">The World Health Organization called the outbreak a pandemic on this day. Millions of people died. The first vaccines were in use within a year. <a href="https://en.wikipedia.org/wiki/COVID-19_pandemic">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-ever-given-blocks-the-suez-canal" data-kind="Incident" data-n="105" data-day="03-23" data-year="2021">
+<p class="stamp"><b>Incident</b> <span>23 March 2021</span> <span>Africa</span></p>
+<div>
+<h3><a href="#the-ever-given-blocks-the-suez-canal">The Ever Given blocks the Suez Canal</a></h3>
+<p class="line">One ship parked sideways. World trade waited behind it for six days.</p>
+<p class="fact">Hundreds of ships were held up. A small excavator next to the enormous bow became famous overnight. <a href="https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="the-james-webb-space-telescope" data-kind="Added" data-n="106" data-day="12-25" data-year="2021">
+<p class="stamp"><b>Added</b> <span>25 December 2021</span> <span>Solar System</span></p>
+<div>
+<h3><a href="#the-james-webb-space-telescope">The James Webb Space Telescope</a></h3>
+<p class="line">Telescope launched folded and assembled itself on the way. 344 parts could each have ended the mission. None did.</p>
+<p class="fact">Webb looks at infrared light from a point about 1.5 million kilometres from Earth, and sees some of the earliest galaxies. <a href="https://en.wikipedia.org/wiki/James_Webb_Space_Telescope">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="pushing-an-asteroid" data-kind="Fixed" data-n="107" data-day="09-26" data-year="2022">
+<p class="stamp"><b>Fixed</b> <span>26 September 2022</span> <span>Solar System</span></p>
+<div>
+<h3><a href="#pushing-an-asteroid">Pushing an asteroid</a></h3>
+<p class="line">Tested whether asteroids can be moved. They can. Feature arrives 66 million years late.</p>
+<p class="fact">The DART probe crashed on purpose into the small asteroid Dimorphos and shortened its orbit by about half an hour. <a href="https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="chatgpt" data-kind="Added" data-n="108" data-day="11-30" data-year="2022">
+<p class="stamp"><b>Added</b> <span>30 November 2022</span> <span>Global</span></p>
+<div>
+<h3><a href="#chatgpt">ChatGPT</a></h3>
+<p class="line">Machines can now hold a conversation. Homework was affected first.</p>
+<p class="fact">The chatbot from OpenAI reached a very large audience within weeks and started a race between technology companies. <a href="https://en.wikipedia.org/wiki/ChatGPT">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Removed" id="nuclear-power-in-germany" data-kind="Removed" data-n="109" data-day="04-15" data-year="2023">
+<p class="stamp"><b>Removed</b> <span>15 April 2023</span> <span>Europe</span></p>
+<div>
+<h3><a href="#nuclear-power-in-germany">Nuclear power in Germany</a></h3>
+<p class="line">Last three nuclear power plants switched off. The discussion about it remains in operation.</p>
+<p class="fact">Germany decided on the final phase-out after the disaster in Fukushima in 2011. <a href="https://en.wikipedia.org/wiki/Nuclear_power_in_Germany">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Fixed" id="voyager-1-repaired" data-kind="Fixed" data-n="110" data-day="04-20" data-year="2024">
+<p class="stamp"><b>Fixed</b> <span>20 April 2024</span> <span>Solar System</span></p>
+<div>
+<h3><a href="#voyager-1-repaired">Voyager 1 repaired</a></h3>
+<p class="line">Probe had been sending nonsense for five months. Fixed remotely, on a computer from the 1970s. Your printer remains out of scope.</p>
+<p class="fact">One memory chip had failed. Engineers moved the code to other parts of the memory, from about 24 billion kilometres away. <a href="https://en.wikipedia.org/wiki/Voyager_1">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Incident" id="the-crowdstrike-outage" data-kind="Incident" data-n="111" data-day="07-19" data-year="2024">
+<p class="stamp"><b>Incident</b> <span>19 July 2024</span> <span>Global</span></p>
+<div>
+<h3><a href="#the-crowdstrike-outage">The CrowdStrike outage</a></h3>
+<p class="line">Security update protected 8.5 million computers against starting up. It was released on a Friday.</p>
+<p class="fact">A faulty update made Windows computers crash all over the world. Flights, hospitals and banks were affected. <a href="https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="a-rocket-caught-by-its-tower" data-kind="Added" data-n="112" data-day="10-13" data-year="2024">
+<p class="stamp"><b>Added</b> <span>13 October 2024</span> <span>Americas</span></p>
+<div>
+<h3><a href="#a-rocket-caught-by-its-tower">A rocket caught by its tower</a></h3>
+<p class="line">Returning rocket booster caught by its own launch tower, with two arms. Landing legs removed from the parts list.</p>
+<p class="fact">On the fifth test flight of Starship, SpaceX caught the 70-metre Super Heavy booster at the first attempt. <a href="https://en.wikipedia.org/wiki/SpaceX_Starship">Wikipedia</a></p>
+</div>
+</article>
+<article class="entry Added" id="artemis-ii" data-kind="Added" data-n="113" data-day="04-01" data-year="2026">
+<p class="stamp"><b>Added</b> <span>1 April 2026</span> <span>Moon</span></p>
+<div>
+<h3><a href="#artemis-ii">Artemis II</a></h3>
+<p class="line">Users returned to the neighbourhood of the Moon after more than 53 years. Drove past, did not get out.</p>
+<p class="fact">Four astronauts flew around the Moon and back, the first people to travel that far since Apollo 17 in 1972. <a href="https://en.wikipedia.org/wiki/Artemis_II">Wikipedia</a></p>
+</div>
+</article>
+</section>
+</div>
+<p class="empty" id="empty" hidden>Nothing logged under that name. Either it never happened, or nobody filled in the form.</p>
+</div>
+</div>
 </main>
-
-<div id="footer-mount"></div>
-
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 <a href="https://aethvion.com">Aethvion</a></p>
+    <ul>
+      <li><a href="/open-issues">Open issues</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="https://github.com/MarcelvanDuijnDev/thesimulationlog.com">GitHub</a></li>
+      <li><a href="https://aethvion.com/contact">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="/js/log.js?v=135a20ca"></script>
 </body>
 </html>

@@ -1,0 +1,51 @@
+# Open issues and scheduled events. status | since or date | title | Wikipedia page
+# log text
+# what is really known
+
+Open | Since the 1800s | The planet is getting warmer | Climate_change
+Cooling system cannot keep up with the exhaust. Cause identified, fix available, assigned to everyone. Highest priority since at least 1988.
+Burning coal, oil and gas is the main cause. The average temperature has already risen by more than one degree Celsius since the nineteenth century.
+
+Open | Since 1933 | Most of the mass is missing | Dark_matter
+Galaxies weigh more than their contents. The difference has been labelled 'dark matter' so the ticket has a name.
+Galaxies rotate as if they contain far more matter than we can see. What it consists of is not known.
+
+Open | Since 1950 | Nobody else appears to be online | Fermi_paradox
+Very large server, one known region with users. Either the others are quiet, or the invitation went to spam.
+There are billions of planets in our galaxy, yet no sign of other civilisations. The physicist Enrico Fermi asked where everybody was.
+
+Open | Since the 1960s | Two rulebooks for one universe | Quantum_gravity
+Large objects and small objects run on different code. Both versions pass all tests. They cannot be installed together.
+General relativity and quantum mechanics both work extremely well, but nobody has a confirmed theory that joins them.
+
+Open | Since 1971 | Is checking as easy as solving? | P_versus_NP_problem
+Reward of one million dollars available. The submitted proofs do not agree with each other.
+The question is whether every problem whose answer can be checked quickly can also be solved quickly. It is one of the Millennium Prize Problems.
+
+Open | Always | Why there is something it is like to be a user | Hard_problem_of_consciousness
+Users report being aware of themselves. Cannot be reproduced on other hardware, or ruled out there.
+Science can describe a lot of what the brain does, but not why it comes with experience.
+
+Won't fix | Since 1968 | Left and right socks | Entropy
+Items leave the pair during washing. Works as designed: there are more ways to be lost than to be found.
+Entropy, loosely put, is a measure of the number of ways in which things can be arranged. The washing machine is not to blame.
+
+Scheduled | 2 August 2027 | Total solar eclipse | Solar_eclipse_of_August_2,_2027
+Daylight switched off along a narrow path for a few minutes. Back to normal afterwards. Do not look directly at the maintenance.
+The Moon will cover the Sun for more than six minutes near Luxor in Egypt. The path also crosses southern Spain.
+
+Scheduled | 13 April 2029 | Asteroid Apophis passes by | 99942_Apophis
+Large object passes underneath some of our satellites. Collision ruled out. It is a Friday.
+Apophis is a few hundred metres across and will come closer than geostationary satellites. It should be visible without a telescope from parts of the world.
+
+Scheduled | 19 January 2038 | The clock runs out of numbers | Year_2038_problem
+Older systems will believe it is 1901. See 'The millennium bug' for how much gratitude to expect for preventing this.
+Many systems count seconds since 1970 in a 32-bit number, which is full at 03:14:07 UTC on that day.
+
+Scheduled | 28 July 2061 | Halley's Comet returns | Halley's_Comet
+Recurring task, runs about every 76 years. Last run in 1986: completed, poor visibility.
+The comet comes closest to the Sun around this date. It has been seen since at least 240 BC.
+
+Scheduled | In about 5 billion years | The Sun runs out of hydrogen | Sun
+End of support for the main light source. Users are advised to have moved by then.
+The Sun will swell into a red giant. The Earth will have become too hot for life long before that.

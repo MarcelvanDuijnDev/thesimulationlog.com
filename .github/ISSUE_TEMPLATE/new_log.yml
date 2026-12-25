@@ -1,108 +1,58 @@
-name: Submit a New Log Entry
-description: Suggest a historical event formatted as a server patch note for TheSimulationLog.
-title: "[LOG]: <Event Name Here>"
+name: Suggest a log entry
+description: Suggest a historical event for The Simulation Log.
+title: "[Log] "
 labels: ["content-submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        ### Welcome to the Simulation Log!
-        Thank you for helping document the server history. 
-        
-        **Rules for Submission:**
-        1. **Realism:** The title must be the real historical event name.
-        2. **Sim Logic:** The description must sound like a System Admin describing a bug, update, or crash.
-        3. **Neutrality:** Use "Server Logic" to describe conflicts (e.g., "Faction A vs Faction B").
-
+        The event must be real. The log line may be a joke, but not about people who suffered.
   - type: input
-    id: event_name
+    id: title
     attributes:
-      label: Event Title (Real History)
-      description: What is the actual name of the event?
-      placeholder: "e.g., The French Revolution"
+      label: Event
+      placeholder: "The printing press"
     validations:
       required: true
-
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      description: As exact as it is known.
+      placeholder: "About 1440"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Added
+        - Changed
+        - Fixed
+        - Removed
+        - Incident
+    validations:
+      required: true
   - type: textarea
-    id: sim_desc
+    id: line
     attributes:
-      label: Simulation Description (The "Sim Logic")
-      description: Describe the event using "Server/Gaming" terminology. (People = Players, Laws = Engine Rules, War = PvP).
-      placeholder: "Region 'France' experienced a GUI overhaul. Monarchy class removed. Guillotine.exe executed multiple times..."
+      label: Log line
+      description: Short and dry, the way a system administrator would write it down.
+      placeholder: "Copying moved from manual to automatic. Price per copy down, number of opinions up."
     validations:
       required: true
-
-  - type: dropdown
-    id: type
+  - type: textarea
+    id: fact
     attributes:
-      label: Log Type (Category)
-      description: |
-        Select the best fit. This determines the card color:
-        - Critical Event (Red): Major global shifts, Wars, Pandemics.
-        - Feature (Green): Inventions, Discoveries, New Eras.
-        - Bug Fix (Blue): Treaties, Politics, Small Conflicts.
-        - Admin Error (Yellow): Disasters, Accidents, Policy Fails.
-        - Resource Alert (Cyan): Energy, Climate, Economy.
-      options:
-        - Critical Event (Red)
-        - Feature (Green)
-        - Bug Fix (Blue)
-        - Admin Error (Yellow)
-        - Resource Alert (Cyan)
+      label: What really happened
+      description: One or two sentences.
     validations:
       required: true
-
-  - type: dropdown
-    id: importance
-    attributes:
-      label: Importance / Visibility
-      description: "High = Always visible. Low = Hidden by default (requires 'Verbose Mode' toggle). Use Low for specific elections, awards, or minor dates."
-      options:
-        - High (Always Visible)
-        - Low (Minor / Verbose Only)
-    validations:
-      required: true
-
   - type: input
-    id: region
+    id: source
     attributes:
-      label: Region / Server
-      placeholder: "e.g., Global, Europe_West, Server: Mars"
-    validations:
-      required: true
-
-  - type: input
-    id: tags
-    attributes:
-      label: Tags
-      description: Comma separated tags.
-      placeholder: "e.g., Policy_Fail, Energy, Irony"
-    validations:
-      required: false
-
-  - type: input
-    id: link_wiki
-    attributes:
-      label: Wikipedia Link (External Archive)
-      description: URL to the real-world history page.
+      label: Source
       placeholder: "https://en.wikipedia.org/wiki/..."
     validations:
-      required: false
-
-  - type: input
-    id: link_grok
-    attributes:
-      label: Grokipedia / AI Link (Optional)
-      description: URL to the real-world history page.
-      placeholder: "https://grokipedia.com/"
-    validations:
-      required: false
-
-  - type: input
-    id: credit_name
-    attributes:
-      label: Credited Username (Optional)
-      description: The name you want displayed on the card (e.g., "Scouted by [YourName]"). Leave blank to remain anonymous.
-      placeholder: "e.g., HistoryBuff99"
-    validations:
-      required: false
+      required: true
